@@ -61,6 +61,7 @@ listing:
   display: block;
   white-space: nowrap;
   font: inherit;
+  font-size: .85em;
   font-weight: 400;
   margin-top: .2rem;
 }
@@ -202,8 +203,6 @@ Moving from academia into banking gave me a different perspective. During my sev
 
 Both experiences continue to shape how I approach new problems. I value mathematical rigour, but I also want to know whether an idea works in practice.
 
-[Research](researchProjects.qmd) · [Publications](publications.qmd) · [University teaching](teaching.qmd)
-
 ## What I am exploring now
 
 I continue to explore stochastic optimisation and quantitative risk modelling, particularly how models can remain useful when forecasts and assumptions change.
@@ -223,7 +222,7 @@ Here are my most recent posts.
 ::: {#home-writing}
 :::
 
-[Explore all my writing →](posts/index.qmd) · [Reading notes →](book-club.qmd)
+[Explore all my writing →](posts/index.qmd)
 
 ::: {.personal-policies}
 
