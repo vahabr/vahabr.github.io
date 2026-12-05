@@ -49,6 +49,28 @@ My undergraduate studies gave me a foundation in electrical engineering, automat
 
 Supervisor: Prof. Dr. Mahmoud Seifouri.
 
+## Awards & Research Visits
+
+### Academic recognition
+
+- **2018 — Paul M. Frank Award, Honourable Mention (finalist).** IFAC SAFEPROCESS, Warsaw. Recognised for the paper *Differentially-Private Distributed Fault Diagnosis for Large-Scale Nonlinear Uncertain Systems*. [Paper](https://doi.org/10.1016/j.ifacol.2018.09.703) · [Announcement](https://www.dcsc.tudelft.nl/~vrostampour/index_main)
+
+### Research visits
+
+| Period | Host institution |
+|---|---|
+| 2018 and 2019 | AIP, Tokyo, Japan |
+| 2016 | CORE, Université catholique de Louvain, Belgium |
+| 2012–2013 | Automatic Control Laboratory (IfA), ETH Zürich, Switzerland |
+
+### Scholarships and research support
+
+- Research visit support — AIP Tokyo (2018 and 2019).
+- MSc scholarship — Politecnico di Milano.
+- MSc research visit support — ETH Zürich.
+
+These experiences introduced me to different research cultures and ways of approaching mathematical problems. They remain an important part of how I think about collaboration and research today.
+
 ## Research
 
 My research interests sit at the intersection of stochastic modelling, optimisation and control. I am particularly interested in uncertainty propagation, tractable mathematical formulations, and how decisions can be coordinated across interconnected systems.
@@ -200,25 +222,3 @@ Teaching has always been a way for me to deepen my own understanding. I enjoy ex
 ### Quantitative education today
 
 I am continuing my interest in teaching through [Quant with Vahab](https://quantwithvahab.com/). The platform brings together quantitative finance, risk modelling and systems thinking, with an emphasis on building intuition through practical examples and computational tools. It is a separate learning platform and remains under development.
-
-## Awards & Research Visits
-
-### Academic recognition
-
-- **2018 — Paul M. Frank Award, Honourable Mention (finalist).** IFAC SAFEPROCESS, Warsaw. Recognised for the paper *Differentially-Private Distributed Fault Diagnosis for Large-Scale Nonlinear Uncertain Systems*. [Paper](https://doi.org/10.1016/j.ifacol.2018.09.703) · [Announcement](https://www.dcsc.tudelft.nl/~vrostampour/index_main)
-
-### Research visits
-
-| Period | Host institution |
-|---|---|
-| 2018 and 2019 | AIP, Tokyo, Japan |
-| 2016 | CORE, Université catholique de Louvain, Belgium |
-| 2012–2013 | Automatic Control Laboratory (IfA), ETH Zürich, Switzerland |
-
-### Scholarships and research support
-
-- Research visit support — AIP Tokyo (2018 and 2019).
-- MSc scholarship — Politecnico di Milano.
-- MSc research visit support — ETH Zürich.
-
-These experiences introduced me to different research cultures and ways of approaching mathematical problems. They remain an important part of how I think about collaboration and research today.
