@@ -1,125 +1,188 @@
 ---
-title: "Home"
-page-layout: article        # show article container (not full-width)
-toc: true                   # enable the right-hand table of contents
-toc-location: right
-toc-title: On this page
-toc-depth: 3
-format:
-  html:
-    theme: cosmo        # <- forces Bootstrap 5
-    css: styles.scss
+title: "Vahab Rostampour"
+description: "Understanding systems. Exploring uncertainty. Making better decisions."
+page-layout: article
+toc: false
+listing:
+  id: home-writing
+  contents: "posts/20*.qmd"
+  type: default
+  sort: "date desc"
+  max-items: 3
+  fields: [date, title]
+  date-format: medium
+  categories: false
+  sort-ui: false
+  filter-ui: false
 ---
 
+```{=html}
+<style>
+/* Homepage only: the shared theme and navigation remain unchanged. */
+.personal-home {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.personal-home .personal-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 205px);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 2.5rem);
+  padding: .35rem 0 1.8rem;
+  margin-bottom: 1.9rem;
+  border-bottom: 1px solid var(--bs-border-color, #dee2e6);
+}
+.personal-home .personal-slogan {
+  font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  margin: 0 0 .85rem;
+}
+.personal-home .personal-disciplines {
+  font-size: .93rem;
+  color: var(--bs-secondary-color, #6c757d);
+  line-height: 1.6;
+  margin: 0;
+}
+.personal-home .personal-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 205px;
+  border-radius: .4rem;
+  justify-self: end;
+}
+.personal-home .personal-prose {
+  max-width: 73ch;
+}
+.personal-home .personal-prose h2 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 2.2rem 0 .8rem;
+  padding-bottom: .2rem;
+  border-bottom: none;
+}
+.personal-home .personal-prose h2:first-child {
+  margin-top: 0;
+}
+.personal-home .personal-prose p {
+  margin-bottom: 1rem;
+}
+.personal-home #home-writing {
+  margin: .7rem 0 1rem;
+}
+.personal-home #home-writing .listing-title {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.personal-home .personal-contact {
+  margin-top: 2rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--bs-border-color, #dee2e6);
+}
+.personal-home .personal-policies {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--bs-border-color, #dee2e6);
+  color: var(--bs-secondary-color, #6c757d);
+  font-size: .75rem;
+  line-height: 1.5;
+}
+.personal-home .personal-policies p {
+  margin: 0 0 .65rem;
+}
+@media (max-width: 575.98px) {
+  .personal-home .personal-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+    padding-bottom: 1.4rem;
+  }
+  .personal-home .personal-portrait {
+    max-width: 155px;
+    justify-self: start;
+  }
+  .personal-home .personal-prose h2 {
+    font-size: 1.3rem;
+  }
+}
+</style>
+```
 
-:::{.columns}
-::: {.column width="38%"}
+::::: {.personal-home}
 
-
-> <div class="lead mt-3">
-[**What Guides My Work**]{.underline}<br>
-Numbers are easy.
-[**Uncertainty**]{.mark} is the real challenge.
-A model is never just numbers on a page.
-It is a [**story**]{.mark} about uncertainty, a reflection of [**choices**]{.mark}, and a map of how we believe the [**world works**]{.mark}. 
-The hardest part of risk is not predicting the future, but deciding what kind of [**future**]{.mark} we are willing to prepare for.<br>
---- Vahab Rostampour, Ph.D.
-<br>
-<br>
+```{=html}
+<div class="personal-hero">
+  <div>
+    <p class="personal-slogan">Understanding systems.<br>Exploring uncertainty.<br>Making better decisions.</p>
+    <p class="personal-disciplines">Mathematics · Finance · Engineering · Technology</p>
+  </div>
+  <img class="personal-portrait" src="img/profile.jpg" alt="Portrait of Vahab Rostampour">
 </div>
+```
 
+:::: {.personal-prose}
 
+## Who I am
 
+I am a quantitative researcher and practitioner with a background in applied mathematics, control engineering and finance. I enjoy working on problems where mathematical ideas meet the real world.
 
-📌 <span class="pill-link"><a href="posts/">Recent updates, notes, & news →</a></span>
+Much of my work has involved understanding how complex systems behave, how uncertainty affects them, and how we can make better decisions when information is incomplete. Over time, I have become as interested in the decisions we make with models as in the mathematics behind them.
 
+## How I think
 
+Numbers are easy. Uncertainty is the real challenge.
 
+A model is never just numbers on a page. It reflects the assumptions we make about how the world works. I am interested in understanding those assumptions, questioning them, and exploring what happens when they no longer hold.
+
+I like to look at problems from different perspectives. Mathematics helps me understand their structure. Engineering helps me think about how systems behave. Finance brings decisions and their consequences into the picture. Technology gives me a way to put these ideas into practice.
+
+For me, the value of a model is not only in how well it describes a system, but also in whether it helps us make a better decision.
+
+## What has shaped me
+
+My academic journey began in engineering and led to a PhD in Applied Mathematics and Control Systems Engineering at Delft University of Technology. I then worked as a postdoctoral researcher at the University of Groningen. My research focused on stochastic optimisation, control, and decision-making under uncertainty, particularly in large-scale energy systems.
+
+Moving from academia into banking gave me a different perspective. Over around seven years in quantitative finance, I have worked at Credit Suisse, UBS and ABN AMRO on credit risk, model validation, impairment modelling and regulatory frameworks such as IFRS 9. This experience taught me how much a model depends on its data, implementation, assumptions and the people who use it.
+
+Both experiences continue to shape how I approach new problems. I value mathematical rigour, but I also want to know whether an idea works in practice.
+
+[Research](researchProjects.qmd) · [Publications](publications.qmd) · [University teaching](teaching.qmd)
+
+## What I am exploring now
+
+I continue to explore stochastic optimisation and quantitative risk modelling, particularly how models can remain useful when forecasts and assumptions change.
+
+I am also interested in how ideas from control theory, data science and finance can be combined to build more useful analytical systems. Recent advances in AI have made me rethink how we develop these systems, how we evaluate them, and where human judgement remains important.
+
+Teaching is another part of this journey. Through [Quant with Vahab](https://quantwithvahab.com/), I am exploring how to make quantitative finance more intuitive and practical, without losing its mathematical foundations.
+
+These interests are evolving. I hope to use this space to document not only what I have done, but also what I am learning and how my thinking changes along the way.
+
+## What I have been writing
+
+Writing helps me organise my thoughts and question my own understanding. I share research notes, observations from professional life, ideas I am exploring, and reflections on books I read.
+
+Here are my most recent posts.
+
+::: {#home-writing}
 :::
 
-::: {.column width="62%"}
-![](img/profile.jpg){width="88%" fig-align="center"}
+[Explore all my writing →](posts/index.qmd) · [Reading notes →](book-club.qmd)
+
+::: {.personal-contact}
+I enjoy exchanging ideas with people from different disciplines. If something here resonates with you, or you would simply like to have a conversation, [feel free to get in touch](mailto:rostampour.v@gmail.com).
 :::
-:::
 
+::::
 
+```{=html}
+<aside class="personal-policies" aria-label="Website policies">
+  <p><strong>Copyright.</strong> All materials on this website are made available for the timely dissemination of scholarly and technical work. Copyright and all rights remain with the original authors or copyright holders. Visitors are expected to respect these rights and comply with the terms of each copyright. Personal use of the material is permitted. Any reproduction, redistribution, or republication of material for commercial purposes, advertising, promotional use, or inclusion in collective works requires prior written permission from the copyright holder.</p>
+  <p><strong>Disclaimer.</strong> The information on this website is provided as is without warranty of any kind. No responsibility or liability is accepted for any loss or damage that may result from reliance on the content of this website. This website may contain links to external sites. These links are provided for convenience only, and no responsibility is assumed for the content or reliability of external websites.</p>
+  <p><strong>Privacy.</strong> This website does not use cookies and does not require you to provide personal information to access its content. If you choose to contact me directly, any personal information you provide will be treated with care and will not be shared without your consent.</p>
+</aside>
+```
 
-
-
-## About me
-
-I am a researcher, quantitative analyst, and entrepreneur with a passion for solving complex problems at the intersection of mathematics, technology, and society. My background spans both **academic research** and **financial industry practice**, giving me a unique perspective on how rigorous theory can be transformed into practical solutions for real-world challenges.
-
-I hold a **PhD in Applied Mathematics and Control Systems Engineering** from Delft University of Technology, where I focused on optimisation, stochastic modelling, and distributed control of large-scale systems such as energy and infrastructure networks. After my PhD, I continued as a **Postdoctoral Researcher at the University of Groningen**, where my work centred on advanced methods in optimisation, learning, and decision-making in uncertain environments.
-
-In parallel to my academic career, I have spent the last **five years as a Senior Quantitative Analyst in banking**, working at leading financial institutions in Zürich and Amsterdam. My focus has been on **model risk management, credit and impairment modelling, and regulatory compliance frameworks** such as IFRS 9, CECL, and stress testing. This experience has strengthened my ability to build bridges between advanced mathematical models, regulatory expectations, and practical business needs.
-
-Today, my research and professional interests converge around **stochastic modelling, optimisation, and risk management** across domains such as **energy systems, financial markets, and infrastructure planning**. I am particularly driven by the question of how **mathematical models, data-driven methods, and economic principles** can be combined to design **robust, transparent, and scalable decision frameworks** for uncertain and dynamic environments.
-
-Beyond my professional work, I enjoy building new ideas into projects, from **smart energy applications for electric vehicles** to **risk and pricing frameworks for decentralised finance**. At heart, I am motivated by curiosity, collaboration, and the ambition to create tools that not only solve technical problems but also contribute to more resilient systems for the future.
-
-
-
-## Highlights
-
-
-* **Scenario Convexification of Nonconvex Uncertain Programs**
-
-My recent work introduces **convexification techniques** that bridge theory and computation in **nonconvex uncertain optimisation** problems. 
-The approach demonstrates how scenario-based approximations can make otherwise intractable models both solvable and practically relevant. 
-This research contributes to the understanding of duality gaps, tractability, and robust decision-making under uncertainty — with applications in portfolio selection and large-scale systems.
-
-* **Lifetime Probability of Default and Kalman Filtering Approaches**
-
-In financial risk management, I have developed methodologies for modelling **lifetime probability of default (PD)**, incorporating **Kalman filtering techniques** to enhance estimation under uncertainty. 
-This work addresses regulatory requirements (IFRS 9, CECL) while providing more stable and transparent credit risk measures. 
-It reflects my broader interest in connecting **stochastic state-space models** with **practical risk assessment frameworks** used in banking.
-
-* **Book Project: Quantitative Interview Questions (QIQ)**
-
-I am authoring a book that brings together **quantitative finance, probability, and statistics** into a practical guide for professionals preparing for technical interviews. 
-The book combines rigorous exercises with clear explanations, covering topics from risk modelling and stochastic processes to applied coding tasks. 
-My aim is to create not just a collection of questions, but a **structured learning resource** that builds both technical mastery and intuition.
-
-
-
-## Outreach
-
-I am always open to **collaboration, discussion, and exchange of ideas** across academia, industry, and entrepreneurship. Whether you are a researcher, practitioner, or simply curious about topics such as **stochastic modelling, optimisation, energy systems, or financial risk management**, I welcome opportunities to connect.
-
-I also enjoy engaging in **talks, panel discussions, and podcasts**, where complex ideas can be translated into accessible conversations that reach a broader audience. If you would like to explore a joint project, invite me for a speaking opportunity, or simply exchange perspectives, please **feel free to reach out directly to me!**
-
-
-
-
-
-
-
-
-## Policies
-This website is equipped with the following policies:
-
-
-#### Copyright
-All materials on this website are made available for the timely dissemination of scholarly and technical work. 
-Copyright and all rights remain with the original authors or copyright holders. 
-Visitors are expected to respect these rights and comply with the terms of each copyright.
-
-Personal use of the material is permitted. 
-Any reproduction, redistribution, or republication of material for commercial purposes, advertising, promotional use, or inclusion in collective works requires prior written permission from the copyright holder.
-
-
-#### Disclaimer
-The information on this website is provided **as is** without warranty of any kind. 
-No responsibility or liability is accepted for any loss or damage that may result from reliance on the content of this website.
-
-This website may contain links to external sites. 
-These links are provided for convenience only, and no responsibility is assumed for the content or reliability of external websites.
-
-
-#### Privacy Issues
-This website does not use cookies and does not require you to provide personal information to access its content. 
-If you choose to contact me directly, any personal information you provide will be treated with care and will not be shared without your consent.
-
-
-
+:::::
