@@ -1,0 +1,143 @@
+---
+title: "Writing Archive"
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
+---
+
+These are the original announcements from the earlier version of my website. They are retained as a historical record, with their original wording and links. They describe the website and projects at the time, not necessarily their current status.
+
+I have revisited the ideas behind them in the linked reflections.
+
+[Return to Writing](index.qmd)
+
+## Hello, world {#hello-announcement}
+
+*Originally published 2025-09-01.* [Read my revised reflection](2025-09-01-hello.qmd)
+
+First post! I’ll use this space for short updates, notes, and news.
+
+## Publication page is ready! {#publications-announcement}
+
+*Originally published 2025-09-02.* [Read my revised reflection](2025-09-02-publications.qmd)
+
+I’ve just refreshed my [**Publications**](../publications.html) page — it’s now fully up to date with my recent journal articles, conference papers, and book contributions.
+
+The list is organised by category and year, with the most recent work at the top. 
+My aim is to make it easier for colleagues, collaborators, and students to browse my research across energy systems, optimisation, and quantitative risk management.
+
+## Research Projects page is ready! {#research-announcement}
+
+*Originally published 2025-09-13.* [Read my revised reflection](2025-09-13-researchProjects.qmd)
+
+I’ve just refreshed my [**Research Projects**](../researchProjects.html) page — it’s now fully up to date with my recent research focuses, past contributions, and applied entrepreneurial initiatives. The page now presents a structured overview of:
+
+* **Selected awards and research visits**, highlighting international collaborations and recognitions such as the Paul M. Frank Award (finalist, IFAC SAFEPROCESS 2018) and visits to AIP Tokyo, CORE Louvain-la-Neuve, and ETH Zürich.
+* **Current projects**, including new work on lifetime PD modelling with Anchored Kalman Filters and scenario convexification in stochastic optimisation.
+* **Past projects**, spanning energy systems integration, smart thermal grids, and reserve scheduling in uncertain power systems.
+* **Applied initiatives**, such as *ChargePool* (behavioural energy pricing for EV charging) and *ZWMCo* (a DeFi hedge fund concept with AVS-based trading and LSDx risk frameworks).
+
+The aim is to show not only the academic trajectory, but also how research ideas translate into international collaboration, recognition, and entrepreneurship.
+
+## Founder page is now live! {#founder-announcement}
+
+*Originally published 2026-02-01.* [Read my revised reflection](2026-02-01-founder.qmd)
+
+I’ve just added a new [**Founder & Entrepreneurial Initiatives**](../founder.html) page to my website. The page brings together a selected part of my applied and entrepreneurial work, with a focus on projects that connect quantitative thinking with product and platform design.
+
+It currently highlights three initiatives:
+
+* [**ChargePool**](https://www.chargepool.io/), an initiative around cleaner and more predictable EV charging experiences.
+* [**Fund Analyst Intelligence**](https://www.fundanalyst.app/), a platform for deterministic, traceable, and defensible fund reporting workflows.
+* [**LSDx**](https://www.lsdsx.xyz/), a quantitative intelligence layer for liquid staking derivatives, with public documentation available [here](https://www.lsdsx.xyz/docs).
+
+The aim of this page is to present the entrepreneurial side of my work more clearly, separately from my academic research projects.
+
+## Online courses section updated {#qwv-announcement}
+
+*Originally published 2026-02-15.* [Read my revised reflection](2026-02-15-qwv.qmd)
+
+:::{.columns}
+::: {.column width="55%"}
+
+
+
+I’ve also updated the [**Teaching**](../teaching.html) section of my website to include my online teaching platform, [**Quant with Vahab**](https://www.quantwithvahab.com/).
+
+The platform is being developed around quantitative finance, risk, evaluation, and decision systems. Its broader aim is to present rigorous ideas in a structured and practical way, connecting mathematical foundations with real analytical workflows.
+
+The public platform is available here: [quantwithvahab.com](https://www.quantwithvahab.com/).
+
+:::
+
+::: {.column width="45%"}
+![](../img/qwv.png){width="75%" fig-align="center"}
+:::
+:::
+
+## Fund Analyst Intelligence is now featured on my Founder page {#faai-announcement}
+
+*Originally published 2026-02-23.* [Read my revised reflection](2026-02-23-faai.qmd)
+
+:::{.columns}
+::: {.column width="55%"}
+
+
+
+I’ve added [**Fund Analyst Intelligence**](https://www.fundanalyst.app/) to the new [**Founder & Entrepreneurial Initiatives**](../founder.html) page on my website.
+
+This project is centred on deterministic analytics, frozen artefacts, provenance, and reproducible reporting workflows for professional investors. It reflects my broader interest in building analytical systems that are not only useful, but also reviewable and defensible.
+
+The platform page presents the main workflow and product direction in more detail.
+
+:::
+
+::: {.column width="45%"}
+![](../img/faai.png){width="75%" fig-align="center"}
+:::
+:::
+
+## LSDx is now featured on my Founder page {#lsdx-announcement}
+
+*Originally published 2026-03-02.* [Read my revised reflection](2026-03-02-lsdx.qmd)
+
+:::{.columns}
+::: {.column width="55%"}
+
+
+
+I’ve added [**LSDx**](https://www.lsdsx.xyz/) to the new [**Founder & Entrepreneurial Initiatives**](../founder.html) page on my website.
+
+LSDx is a research-driven initiative focused on analytical infrastructure for liquid staking derivatives. The project is built around pricing logic, liquidity interpretation, collateral quality, and market structure in decentralised finance.
+
+The main website is available [here](https://www.lsdsx.xyz/), and the technical documentation can be found [here](https://www.lsdsx.xyz/docs).
+
+
+:::
+
+::: {.column width="45%"}
+![](../img/lsdx.jpg){width="75%" fig-align="center"}
+:::
+:::
+
+## ChargePool is now featured on my Founder page {#chargepool-announcement}
+
+*Originally published 2026-04-23.* [Read my revised reflection](2026-04-23-cp.qmd)
+
+:::{.columns}
+::: {.column width="55%"}
+
+
+I’ve added [**ChargePool**](https://www.chargepool.io/) to the new [**Founder & Entrepreneurial Initiatives**](../founder.html) page on my website.
+
+ChargePool reflects my interest in energy systems, pricing design, and uncertainty-aware product thinking. The broader idea is to contribute to a cleaner and more seamless EV charging experience, while grounding the platform in rigour, structure, and trust.
+
+The public project page is still under construction, but the core direction is already visible on the site.
+:::
+
+::: {.column width="45%"}
+![](../img/cp.png){width="75%" fig-align="center"}
+:::
+:::

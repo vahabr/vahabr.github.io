@@ -1,14 +1,26 @@
 ---
-title: "Founder page is now live!"
+title: "Archive: What connects my applied ideas"
 date: 2026-02-01
+date-modified: 2026-12-05
+categories: ["Archive"]
+description: "A retrospective on finding a common direction across applied projects."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
-I’ve just added a new [**Founder & Entrepreneurial Initiatives**](../founder.html) page to my website. The page brings together a selected part of my applied and entrepreneurial work, with a focus on projects that connect quantitative thinking with product and platform design.
+When I originally introduced a Founder page, I wanted to show how ideas from quantitative research could be applied in different settings. Looking back, I am more interested in what these ideas have in common than in presenting them as a list of ventures.
 
-It currently highlights three initiatives:
+## From a model to a useful system
 
-* [**ChargePool**](https://www.chargepool.io/), an initiative around cleaner and more predictable EV charging experiences.
-* [**Fund Analyst Intelligence**](https://www.fundanalyst.app/), a platform for deterministic, traceable, and defensible fund reporting workflows.
-* [**LSDx**](https://www.lsdsx.xyz/), a quantitative intelligence layer for liquid staking derivatives, with public documentation available [here](https://www.lsdsx.xyz/docs).
+An analytical idea does not become useful simply because it is technically sound. It needs a clear problem, data that can support the analysis, an implementation that can be trusted and a way for people to use the result.
 
-The aim of this page is to present the entrepreneurial side of my work more clearly, separately from my academic research projects.
+Different applications bring different constraints. Yet I keep returning to uncertainty, decision quality and the design of systems that can be understood and evaluated.
+
+## What I take from it
+
+**A coherent direction matters more than the number of projects.** I prefer to use this website to explain the underlying ideas and what I am learning, rather than catalogue every initiative.
+
+The original announcement is retained in the [writing archive](archive.qmd#founder-announcement).

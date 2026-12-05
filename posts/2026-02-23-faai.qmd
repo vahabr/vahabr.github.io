@@ -1,24 +1,26 @@
 ---
-title: "Fund Analyst Intelligence is now featured on my Founder page"
+title: "Archive: Why analytical results need a history"
 date: 2026-02-23
+date-modified: 2026-12-05
+categories: ["Archive"]
+description: "A reflection on reproducibility, provenance and trust in investment analysis."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
+The idea behind Fund Analyst Intelligence was to make investment reporting more reproducible and easier to review. What interests me is a question that extends beyond fund reporting: how do we know where an analytical result came from?
 
+## More than a number
 
-:::{.columns}
-::: {.column width="55%"}
+A report can present a precise number without making clear which data, assumptions or computation produced it. If the number changes, it may then be difficult to explain why.
 
+A useful analytical system should preserve enough information to reconstruct a result. That includes the data version, relevant assumptions and calculation logic. This matters particularly when financial decisions depend on the analysis.
 
+## What I take from it
 
-I’ve added [**Fund Analyst Intelligence**](https://www.fundanalyst.app/) to the new [**Founder & Entrepreneurial Initiatives**](../founder.html) page on my website.
+**Reproducibility is part of the quality of an analytical result, not an optional feature added afterwards.** I find this principle relevant to research, risk modelling and other decision systems.
 
-This project is centred on deterministic analytics, frozen artefacts, provenance, and reproducible reporting workflows for professional investors. It reflects my broader interest in building analytical systems that are not only useful, but also reviewable and defensible.
-
-The platform page presents the main workflow and product direction in more detail.
-
-:::
-
-::: {.column width="45%"}
-![](../img/faai.png){width="75%" fig-align="center"}
-:::
-:::
+The original announcement is retained in the [writing archive](archive.qmd#faai-announcement).

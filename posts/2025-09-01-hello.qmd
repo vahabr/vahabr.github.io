@@ -1,6 +1,28 @@
 ---
-title: "Hello, world"
+title: "Why I started writing"
 date: 2025-09-01
+date-modified: 2026-12-05
+categories: ["Personal Reflections"]
+description: "Writing as a way to clarify ideas and document intellectual development."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
-First post! I’ll use this space for short updates, notes, and news.
+When I first created this space, I imagined it as a place for short updates, notes and news. Looking back, I think it can serve a more interesting purpose.
+
+I work across different areas: mathematics, engineering, finance and technology. Ideas emerge in one context and sometimes become useful in another. Writing gives me a way to make those connections visible.
+
+## Writing to understand
+
+An idea can appear clear in my mind until I try to explain it. Writing forces me to identify the assumptions, distinguish what I know from what I suspect, and recognise where my understanding is still incomplete.
+
+I do not think every piece of writing needs to present a finished conclusion. Sometimes a well-posed question is more valuable than a confident answer.
+
+## What I take from it
+
+I want this website to be a record of how my thinking develops, not simply a record of what I have done. Some ideas will change as I learn more. That is part of the reason for writing them down.
+
+**Writing is not only a way to share knowledge. It is also a way to examine it.**

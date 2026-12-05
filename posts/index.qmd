@@ -1,11 +1,27 @@
 ---
-title: "Blog"
+title: "Writing"
+page-layout: article
+toc: false
 listing:
-  contents: .
+  contents: "20*.qmd"
   sort: "date desc"
   type: default
-  categories: false
+  fields: [date, title, description, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  exclude:
+    title: "Archive:*"
   feed: true
 ---
 
-Short updates, notes, and news.
+I write to understand things better.
+
+This is a space for ideas, questions and reflections that emerge from my research, professional experience, reading and curiosity.
+
+My interests span mathematics, finance, engineering, technology and personal development. I am particularly interested in the connections between these areas and what we can learn by looking beyond the boundaries of individual disciplines.
+
+Some of the ideas shared here are well developed. Others are still evolving. I see writing as a way to question my own understanding, explore different perspectives and document how my thinking changes over time.
+
+Browse by category or search for a topic. You can also explore my [book collection](../book-club.qmd). [Earlier announcements and updates](archive.qmd) are kept separately in the archive.
+

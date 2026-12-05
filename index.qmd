@@ -8,6 +8,8 @@ toc-depth: 2
 listing:
   id: home-writing
   contents: "posts/20*.qmd"
+  exclude:
+    title: "Archive:*"
   type: default
   sort: "date desc"
   max-items: 3

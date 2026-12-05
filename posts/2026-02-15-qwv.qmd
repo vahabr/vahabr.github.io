@@ -1,23 +1,34 @@
 ---
-title: "Online courses section updated"
+title: "What teaching quantitative finance means to me"
 date: 2026-02-15
+date-modified: 2026-12-05
+categories: ["Personal Reflections"]
+description: "Why mathematical intuition, practical computation and good questions belong together."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
+Developing [Quant with Vahab](https://quantwithvahab.com/) has made me think about how quantitative finance should be taught.
 
-:::{.columns}
-::: {.column width="55%"}
+Much of the subject is introduced through formulas and mathematical definitions. Those foundations are important. But a learner can know a formula without understanding why it is useful or what happens when its assumptions fail.
 
+## Connecting mathematics with intuition
 
+I like to begin with a question. Why do we measure risk in a particular way? What does a model tell us? What information does it leave out?
 
-I’ve also updated the [**Teaching**](../teaching.html) section of my website to include my online teaching platform, [**Quant with Vahab**](https://www.quantwithvahab.com/).
+Once the question is clear, the mathematical formulation has a purpose. An example, simulation or computational experiment can show how the result behaves when we change an assumption.
 
-The platform is being developed around quantitative finance, risk, evaluation, and decision systems. Its broader aim is to present rigorous ideas in a structured and practical way, connecting mathematical foundations with real analytical workflows.
+This is the connection I want to explore through teaching: from the problem to the model, and from the model back to the decision.
 
-The public platform is available here: [quantwithvahab.com](https://www.quantwithvahab.com/).
+## Learning by explaining
 
-:::
+Teaching also helps me examine my understanding. It is possible to be familiar with a method for years and still find it difficult to explain its essential idea in a few simple sentences.
 
-::: {.column width="45%"}
-![](../img/qwv.png){width="75%" fig-align="center"}
-:::
-:::
+If I cannot explain why a method matters, I may need to think about it again.
+
+## What I take from it
+
+**Quantitative education should develop judgement as well as technical skills.** My aim with QWV is to help learners understand the reasoning behind the mathematics and become more confident in applying it themselves.

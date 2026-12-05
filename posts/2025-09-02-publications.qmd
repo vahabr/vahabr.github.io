@@ -1,13 +1,30 @@
 ---
-title: "Publication page is ready!"
+title: "Why sharing research matters"
 date: 2025-09-02
+date-modified: 2026-12-05
+categories: ["Perspectives"]
+description: "A research record helps people find ideas, understand evidence and build on earlier work."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
+When I organised my publications on this website, my immediate objective was simple: make the research easier to find. But I think there is a broader reason for keeping a clear record of scientific work.
 
+## Research as a continuing conversation
 
-I’ve just refreshed my [**Publications**](../publications.html) page — it’s now fully up to date with my recent journal articles, conference papers, and book contributions.
+A paper is rarely the end of a research question. It establishes what was studied, the assumptions that were made and the contribution that was possible at the time. Other researchers can challenge those assumptions or use the results in a different context.
 
-The list is organised by category and year, with the most recent work at the top. 
-My aim is to make it easier for colleagues, collaborators, and students to browse my research across energy systems, optimisation, and quantitative risk management.
+Looking at my earlier work in energy systems and stochastic optimisation, I am interested in the ideas that remain relevant when the application changes. Methods used to study uncertainty in engineering can also inform questions in finance.
 
+## Making research accessible
 
+Accessibility goes beyond providing a citation. Clear explanations, links to papers and reproducible code where available make it easier for someone else to understand a contribution. This matters when work moves between disciplines with different terminology and conventions.
+
+## What I take from it
+
+I want my [academic record](../academic.qmd#publications) to be useful to people interested in the questions behind the publications, not simply the number of papers.
+
+**Sharing research is part of doing research.** Making ideas understandable and open to examination is how they become useful beyond the original project.

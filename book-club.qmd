@@ -1,5 +1,5 @@
 ---
-title: "Book Club"
+title: "Reading Notes"
 page-layout: article
 freeze: true
 toc: true                   # enable the right-hand table of contents
@@ -30,7 +30,9 @@ toc-depth: 2
 </style>
 ```
 
-Welcome to my personal book club. Click a cover to read the full summary.
+These are my personal reflections on books I have read: the ideas that stayed with me, what I question and what I take from them. Click a cover to read my perspective.
+
+[Explore all writing](posts/index.qmd)
 
 :::::: book-grid
 

@@ -1,15 +1,30 @@
 ---
-title: "Research Projects page is ready!"
+title: "Connecting research across disciplines"
 date: 2025-09-13
+date-modified: 2026-12-05
+categories: ["Perspectives"]
+description: "What research in energy systems and optimisation has in common with financial risk."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
+Reorganising my research projects made me think about what connects work that appears to belong to different disciplines.
 
-I’ve just refreshed my [**Research Projects**](../researchProjects.html) page — it’s now fully up to date with my recent research focuses, past contributions, and applied entrepreneurial initiatives. The page now presents a structured overview of:
+My earlier research was mainly in energy systems, optimisation and control. My more recent work has also involved financial risk and credit modelling. These applications raise some similar mathematical questions.
 
-* **Selected awards and research visits**, highlighting international collaborations and recognitions such as the Paul M. Frank Award (finalist, IFAC SAFEPROCESS 2018) and visits to AIP Tokyo, CORE Louvain-la-Neuve, and ETH Zürich.
-* **Current projects**, including new work on lifetime PD modelling with Anchored Kalman Filters and scenario convexification in stochastic optimisation.
-* **Past projects**, spanning energy systems integration, smart thermal grids, and reserve scheduling in uncertain power systems.
-* **Applied initiatives**, such as *ChargePool* (behavioural energy pricing for EV charging) and *ZWMCo* (a DeFi hedge fund concept with AVS-based trading and LSDx risk frameworks).
+## Looking for the common structure
 
-The aim is to show not only the academic trajectory, but also how research ideas translate into international collaboration, recognition, and entrepreneurship.
+In an electricity network, decisions must be made before future supply and demand are known. In credit risk, we assess future outcomes without knowing how the economy will evolve. The data, objectives and consequences differ. In both cases, however, we need to understand uncertainty and how it affects decisions.
 
+That does not mean the same model can be moved from one field to another unchanged. The constraints and institutional context of each application matter.
+
+## Learning across disciplines
+
+Stochastic optimisation, feedback, state-space models and distributed decision-making offer ways to investigate these connections. I also want to understand the limits of transferring a method. A new application is an opportunity to question the original assumptions, not simply reuse a familiar tool.
+
+## What I take from it
+
+**Disciplines provide different ways of looking at the world. They do not have to define the boundaries of the problems we study.** My [research projects](../academic.qmd#research) reflect that continuing interest.

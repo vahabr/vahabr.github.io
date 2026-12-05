@@ -1,116 +1,39 @@
 ---
-title: "Book Reading Summary – The Power of Habit"
+title: "What I learned from The Power of Habit"
 date: 2025-10-01
-page-layout: article        # show article container (not full-width)
-toc: true                   # enable the right-hand table of contents
+date-modified: 2026-12-05
+categories: ["Reading Notes"]
+description: "Thinking about behaviour as a system of triggers, routines and feedback."
+page-layout: article
+toc: true
 toc-location: right
-toc-title: On this page
-toc-depth: 3
+toc-title: "On this page"
+toc-depth: 2
+image: ../img/PowerHabit.jpg
 ---
 
+*Reading note on The Power of Habit by Charles Duhigg.*
 
-## Core Idea
+![Book cover: The Power of Habit](../img/PowerHabit.jpg){width="145px" fig-align="left"}
 
-:::{.columns}
-::: {.column width="55%"}
+The most useful idea in Duhigg's book is the habit loop: a cue triggers a routine, and the routine produces a reward. It offers a simple way to understand why certain behaviours repeat even when we would prefer to act differently.
 
-*The Power of Habit* explores the science of how habits work — how they’re formed, how they can be changed, and how they drive individual lives, organisations, and societies. The core model Duhigg presents is the **Habit Loop**:  
-**Cue → Routine → Reward**.  
+## Behaviour as a system
 
-By understanding this loop, anyone can identify bad habits and deliberately reprogram them. Habits are not destiny — they are malleable patterns shaped by repetition, emotion, and belief.
+Coming from control engineering, I find it natural to think about feedback and repeated patterns. The habit loop reminds me that behaviour depends not only on our intentions but also on the environment in which we make decisions.
 
-> Change might not be fast and it isn't always easy. But with time and effort, almost any habit can be reshaped.
+If a routine keeps returning, simply telling ourselves to stop may not address the mechanism that sustains it. Understanding the trigger and reward can make the problem more concrete. We can consider changing the environment or replacing the routine rather than relying entirely on willpower.
 
+## Small changes can matter
 
+The idea of keystone habits is particularly interesting. A change in one behaviour can influence others. A consistent time for focused work, for example, might also create a clearer boundary between work and rest.
 
-:::
+I would treat this as an experiment rather than a promise. People have different constraints.
 
-::: {.column width="45%"}
-![](../img/PowerHabit.jpg){width="75%" fig-align="center"}
-:::
-:::
+## Where I would be careful
 
+Human behaviour is more complicated than a three-part model. Health, emotion, social conditions and individual circumstances matter. The book is most useful as a framework for asking better questions.
 
+## What I take from it
 
-
-
-
-
-
-## Personal Frank View
-
-
-
-This is a readable, accessible, and well-researched book that’s had a big cultural impact — and for good reason.  
-The core model is simple but surprisingly powerful. The best parts are the vivid case studies: from P&G’s Febreze marketing to Michael Phelps’s visualisation rituals.
-
-However, the book suffers from **some repetition**, and not every chapter delivers the same insight density. The science is sometimes stretched to fit narrative needs — and there’s limited guidance on what to actually do, beyond “identify your habit loop.”  
-
-Still, it’s **essential reading** for anyone serious about behaviour change — in life or leadership. Take it more as a framing tool than a behaviour manual.
-
-
-
-## Chapters Summary
-
-#### Chapter 1: The Habit Loop
-> “Habits, scientists say, emerge because the brain is constantly looking for ways to save effort.”
-
-This chapter introduces the **cue → routine → reward** model of how habits work. Through examples like rats in mazes and people brushing teeth, Duhigg explains that the brain automates behaviour to conserve energy. The key to habit change is identifying the cue and reward, and swapping out the routine.
-
----
-
-#### Chapter 2: The Craving Brain
-> “Craving is what powers the habit loop.”
-
-Duhigg explores how **craving drives habits** — it’s not just repetition, but the anticipation of a reward that cements the loop. He illustrates this with P&G’s launch of Febreze and the neurological changes in smokers and gamblers. Marketing often succeeds by attaching emotional cravings to specific cues.
-
----
-
-#### Chapter 3: The Golden Rule of Habit Change
-> “You can’t extinguish a bad habit. You can only change it.”
-
-This chapter presents the core prescription: keep the same **cue** and **reward**, but change the **routine**. He uses examples like Tony Dungy’s NFL strategy and Alcoholics Anonymous to show that belief and community also reinforce habit rewiring.
-
----
-
-#### Chapter 4: Keystone Habits, or The Ballad of Paul O’Neill
-> “Some habits matter more than others in remaking businesses and lives.”
-
-Here, Duhigg introduces **keystone habits** — powerful routines that trigger positive ripple effects. The story of Paul O’Neill transforming Alcoa by obsessing over workplace safety shows how one keystone habit can restructure organisational culture.
-
----
-
-#### Chapter 5: Starbucks and the Habit of Success
-> “Willpower isn’t just a skill. It’s a muscle.”
-
-This chapter focuses on **willpower** as a learnable and exhaustible resource. Duhigg shows how Starbucks trained baristas to handle stress with pre-scripted habits — turning willpower into a routine itself. The same applies to personal habits like budgeting or fitness.
-
----
-
-#### Chapter 6: The Power of a Crisis
-> “Crises are so valuable, they’re often not wasted.”
-
-Organisations often only change entrenched habits during crisis. Duhigg shows how hospitals and the London Underground used moments of breakdown to reshape culture and decision-making — because **crisis disrupts routine and opens a window for new norms**.
-
----
-
-#### Chapter 7: How Target Knows What You Want Before You Do
-> “Companies are teaching us to crave.”
-
-This controversial chapter dives into how companies — especially Target — use **habit data** to predict customer behaviour, often before the customer is consciously aware of it (e.g., pregnancy prediction based on purchase patterns). It raises ethical questions about data, manipulation, and consumer autonomy.
-
----
-
-#### Chapter 8: Saddleback Church and the Montgomery Bus Boycott
-> “Movements don’t emerge because everyone suddenly decides to face the same direction. They rely on social habits.”
-
-This chapter shifts to **social habits** — how movements grow through weak ties, peer pressure, and a sense of identity. From Rick Warren’s church-building to the civil rights movement, Duhigg explains how habitual patterns of connection and expectation scale collective action.
-
----
-
-#### Chapter 9: The Neurology of Free Will
-> “Some habits are so strong, they overpower our will.”
-
-In this final chapter, Duhigg tackles the tension between **habit and responsibility**. He describes legal cases (e.g. a sleepwalking murderer, compulsive gamblers) where habit patterns dominate choice. His conclusion: we are responsible for habits once we are **aware of them** — but not before. Awareness creates agency.
-
----
+**Design the conditions for a behaviour instead of relying only on the intention to perform it.** Small, repeatable actions can be more useful than ambitious plans that depend on perfect motivation every day.

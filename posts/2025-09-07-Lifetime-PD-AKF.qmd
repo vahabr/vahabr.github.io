@@ -1,7 +1,16 @@
 ---
 title: "Stabilising Lifetime PD Models under Forecast Uncertainty"
-categories: [Credit risk, IFRS 9, CECL, State-space models, Kalman filtering, Transition matrices, PD term structure, Uncertainty & robustness]
+categories: ["Research Notes"]
+description: "A research perspective on how macroeconomic forecast errors propagate through lifetime credit risk estimates."
 keywords:
+  - Credit risk
+  - IFRS 9
+  - CECL
+  - State-space models
+  - Kalman filtering
+  - Transition matrices
+  - PD term structure
+  - Uncertainty and robustness
   - lifetime PD
   - point-in-time PD
   - macroeconomic scenarios
@@ -14,6 +23,7 @@ keywords:
   - transition-matrix projection
 image: ../img/akf-social-card-light.png
 date: 2025-09-07
+date-modified: 2026-12-05
 page-layout: article
 toc: true
 execute:
@@ -31,6 +41,20 @@ execute:
 
 
 
+
+## My research perspective
+
+One of the questions I find particularly interesting in credit risk modelling is what happens when a model is used far beyond the horizon over which its inputs can be forecast reliably. Lifetime probability of default is a good example.
+
+A forecast error that appears modest in one period can propagate through a multi-year projection. This raises a question about model design: can we retain useful sensitivity to economic conditions without allowing uncertain forecasts to dominate the long-run behaviour of the model?
+
+In this work, I explore that question using an anchored Kalman filtering approach. The idea connects my earlier interest in stochastic stability and control systems with a practical problem in financial risk.
+
+## What I take from this work
+
+For me, the important distinction is between responding to meaningful changes in economic conditions and amplifying forecast noise. **A stable model should not necessarily be an insensitive model.** We need to understand which changes carry information and which are a consequence of uncertainty in the inputs.
+
+The mathematical and simulation results in this preprint concern the proposed model and its assumptions. They are a starting point for further investigation, not a claim that the method has been validated for every real portfolio or regulatory setting.
 
 ## Abstract
 Estimating lifetime probabilities of default (PDs) under IFRS9 and CECL requires projecting point--in--time transition matrices over multiple years. 
@@ -50,14 +74,14 @@ Simulation on a synthetic corporate portfolio confirms that anchoring reduces fo
 - **arXiv preprint:** <http://arxiv.org/abs/2509.10586> 
 
 ## How to cite
-Rostampour, V. (2025). *Stabilising Lifetime PD Models under Forecast Uncertainty*. arXiv:XXXXXXXX.
+Rostampour, V. (2025). *Stabilising Lifetime PD Models under Forecast Uncertainty*. arXiv:2509.10586.
 
 ```{bibtex}
 @misc{rostampour2025akf,
   title        = {Stabilising Lifetime PD Models under Forecast Uncertainty},
   author       = {Rostampour, Vahab},
   year         = {2025},
-  eprint       = {http://arxiv.org/abs/2509.10586},
+  eprint       = {2509.10586},
   archivePrefix= {arXiv},
   primaryClass = {q-fin.RM}
 }

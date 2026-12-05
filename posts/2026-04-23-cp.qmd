@@ -1,23 +1,28 @@
 ---
-title: "ChargePool is now featured on my Founder page"
+title: "Archive: Predictability as a form of value"
 date: 2026-04-23
+date-modified: 2026-12-05
+categories: ["Archive"]
+description: "Why the design of a price can matter as much as its average level."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
+The original idea behind ChargePool was to explore more predictable pricing for electric vehicle charging. What attracted me to the problem was the relationship between uncertainty and how people experience the cost of a service.
 
+## Price versus predictability
 
-:::{.columns}
-::: {.column width="55%"}
+Two services can have similar expected costs while offering very different experiences. One might have stable pricing. The other might be inexpensive on some occasions and much more expensive on others.
 
+The average cost does not capture the full difference. Predictability can help a person plan, compare alternatives and make decisions without constantly reassessing the price.
 
-I’ve added [**ChargePool**](https://www.chargepool.io/) to the new [**Founder & Entrepreneurial Initiatives**](../founder.html) page on my website.
+Making prices more predictable does not remove the underlying economic uncertainty. It changes where the risk sits. A sustainable pricing design must account for that transfer rather than simply promise stability.
 
-ChargePool reflects my interest in energy systems, pricing design, and uncertainty-aware product thinking. The broader idea is to contribute to a cleaner and more seamless EV charging experience, while grounding the platform in rigour, structure, and trust.
+## What I take from it
 
-The public project page is still under construction, but the core direction is already visible on the site.
-:::
+**Reducing uncertainty can itself create value, provided the cost of bearing that uncertainty is understood.** This is a connection between energy markets, risk management and product design that I find interesting.
 
-::: {.column width="45%"}
-![](../img/cp.png){width="75%" fig-align="center"}
-:::
-:::
-
+The original announcement is retained in the [writing archive](archive.qmd#chargepool-announcement).

@@ -1,26 +1,28 @@
 ---
-title: "LSDx is now featured on my Founder page"
+title: "Archive: Looking beyond the price of an asset"
 date: 2026-03-02
+date-modified: 2026-12-05
+categories: ["Archive"]
+description: "A reflection on liquidity, collateral and the structure behind financial risk."
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
 ---
 
+LSDx was introduced as an analytical initiative in liquid staking derivatives. Its original focus included pricing, liquidity, collateral quality and market structure.
 
+The broader question that interests me is how much information a market price actually gives us about risk.
 
-:::{.columns}
-::: {.column width="55%"}
+## Understanding the underlying system
 
+A price is an observable number. It is also the outcome of a larger system of incentives, trading conditions, liquidity and expectations. If the structure of that system changes, the information contained in the price can change as well.
 
+It is important to understand not only how a price behaves historically, but also the mechanisms that could make an asset difficult to value or trade under different conditions.
 
-I’ve added [**LSDx**](https://www.lsdsx.xyz/) to the new [**Founder & Entrepreneurial Initiatives**](../founder.html) page on my website.
+## What I take from it
 
-LSDx is a research-driven initiative focused on analytical infrastructure for liquid staking derivatives. The project is built around pricing logic, liquidity interpretation, collateral quality, and market structure in decentralised finance.
+**Market risk cannot always be understood from prices alone.** The quality of the underlying information and the structure of the market deserve independent attention.
 
-The main website is available [here](https://www.lsdsx.xyz/), and the technical documentation can be found [here](https://www.lsdsx.xyz/docs).
-
-
-:::
-
-::: {.column width="45%"}
-![](../img/lsdx.jpg){width="75%" fig-align="center"}
-:::
-:::
-
+The original announcement is retained in the [writing archive](archive.qmd#lsdx-announcement).
