@@ -16,7 +16,12 @@ image: ../img/PowerHabit.jpg
 ::: {.book-reading-intro style="display: flow-root;"}
 
 ```{=html}
-<img class="book-reading-cover" width="145" height="210" style="display: block; float: right; width: clamp(110px, 24vw, 145px) !important; max-width: 40% !important; height: clamp(160px, 34.8vw, 210px) !important; max-height: 210px !important; aspect-ratio: auto !important; object-fit: contain !important; object-position: center top !important; margin: 0 0 1rem 1.25rem;" src="../img/PowerHabit.jpg" alt="Book cover: The Power of Habit">
+<div class="reading-cover-frame" style="float:right;display:block;width:140px!important;height:210px!important;min-width:140px!important;max-width:140px!important;min-height:210px!important;max-height:210px!important;margin:0 0 1rem 1.25rem;padding:0;box-sizing:content-box;">
+  <svg xmlns="http://www.w3.org/2000/svg" width="140" height="210" viewBox="0 0 140 210" role="img" aria-label="Book cover: The Power of Habit" style="display:block;width:140px!important;height:210px!important;max-width:none!important;max-height:none!important;overflow:hidden;">
+    <title>Book cover: The Power of Habit</title>
+    <image href="../img/PowerHabit.jpg" x="0" y="0" width="140" height="210" preserveAspectRatio="xMidYMid meet"/>
+  </svg>
+</div>
 ```
 
 The most useful idea in Duhigg's book is the habit loop: a cue triggers a routine, and the routine produces a reward. It offers a simple way to understand why certain behaviours repeat even when we would prefer to act differently.
