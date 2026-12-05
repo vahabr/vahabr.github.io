@@ -17,7 +17,7 @@ website:
       - text: Academic
         href: academic.qmd
       - text: Professional
-        href: "index.qmd#what-has-shaped-me"
+        href: professional.qmd
       - text: Writing
         href: posts/index.qmd
       - text: QWV Platform
