@@ -1,0 +1,224 @@
+---
+title: "Academic"
+page-layout: article
+toc: true
+toc-location: right
+toc-title: "On this page"
+toc-depth: 2
+---
+
+My academic journey has been guided by one question: how can we make good decisions in complex systems when the future is uncertain?
+
+I began with electrical engineering, moved into control systems and applied mathematics, and later brought these ideas into quantitative finance. My academic work spans stochastic optimisation, distributed control, energy systems and risk modelling. What connects these areas is an interest in the structure of uncertainty and the decisions we make in its presence.
+
+## Academic Journey
+
+### Postdoctoral research — University of Groningen
+
+*September 2018 – December 2019 · Netherlands*
+
+At the Engineering and Technology Institute Groningen, I worked on the integration of energy systems. My research explored how electricity, gas and heat networks can be coordinated under uncertain supply and demand. I also contributed to graduate teaching in stochastic programming and engineering.
+
+### PhD — Delft University of Technology
+
+*September 2014 – September 2018 · Netherlands*
+
+I completed my PhD in Applied Mathematics and Control Systems Engineering at the Delft Center for Systems and Control (DCSC). My research focused on data-driven decision-making, stochastic optimisation and distributed control of interconnected systems. Smart energy systems provided a setting in which to study both the mathematical questions and their practical consequences.
+
+**Dissertation:** *Distributed Data-Driven Decision Making in Uncertain Networked Systems with Applications in Smart Energy Systems.*
+
+Supervisors: Prof. Dr. Tamás Keviczky and Prof. Dr. Nathan van de Wouw. [Dissertation (DOI)](https://doi.org/10.4233/uuid:b620d797-9e41-4ea4-8fd2-6375aab609a9)
+
+### MSc — Politecnico di Milano and ETH Zürich
+
+*Completed April 2013 · Italy and Switzerland*
+
+I studied Control Systems Engineering at Politecnico di Milano and carried out my master's thesis at the Automatic Control Laboratory (IfA) of ETH Zürich. This was my first opportunity to work on stochastic optimisation for large-scale energy systems, a direction that would later shape my doctoral research.
+
+**Thesis:** *Tractable Reserve Scheduling Formulations for Power Systems with Uncertain Generation.*
+
+Supervisors: Prof. Dr. John Lygeros and Prof. Dr. Maria Prandini. [Master's thesis (PDF)](https://www.politesi.polimi.it/retrieve/a81cb05a-5e53-616b-e053-1605fe0a889a/MasterThesisReport.pdf)
+
+### BSc — Electrical and Electronic Engineering
+
+*Completed April 2008*
+
+My undergraduate studies gave me a foundation in electrical engineering, automation and control. My thesis explored web-based control technologies for smart buildings.
+
+**Thesis:** *Web-Based Control Technologies for Smart Building Automations.*
+
+Supervisor: Prof. Dr. Mahmoud Seifouri.
+
+## Research
+
+My research interests sit at the intersection of stochastic modelling, optimisation and control. I am particularly interested in uncertainty propagation, tractable mathematical formulations, and how decisions can be coordinated across interconnected systems.
+
+### Research in development
+
+**Scenario convexification of stochastic nonconvex programmes**
+
+How can we make nonconvex optimisation problems under uncertainty more tractable? In joint work with Akiko Takeda and Takafumi Kanamori, we study scenario approximations through a set-valued formulation and Shapley–Folkman convexification. The work investigates dimension-dependent duality-gap bounds for chance constraints and vanishing gaps for expectation constraints. The manuscript, *Vanishing Duality Gap in Uncertain Nonconvex Problems*, is a working research contribution rather than a published journal article.
+
+**Anchored Kalman filtering for lifetime probability of default**
+
+Long-horizon credit risk estimates can become unstable when errors in macroeconomic forecasts accumulate. I study how a state-space model with an anchored observation process can reduce this sensitivity. The research develops stability arguments and illustrates the approach through simulations of a synthetic corporate portfolio.
+
+[Preprint (2025)](https://arxiv.org/abs/2509.10586) · [Research code](https://github.com/vahabr/research-lab/tree/main/lifetime-PD-AKF)
+
+### Earlier research projects
+
+**ERSAS — Energy system integration** | Postdoctoral research, 2018–2019
+
+The project examined how electricity, gas and heat networks could operate together more efficiently and reliably. My work focused on modelling uncertainty in renewable generation and demand, and on distributed control and risk-aware optimisation for energy flexibility. The research was conducted at the University of Groningen with industry and research partners, supported by the Netherlands Organisation for Scientific Research (NWO).
+
+Selected outputs: [Demand flexibility management](https://doi.org/10.3390/en13246532) · [Buildings-to-grid integration](https://doi.org/10.1109/CDC40024.2019.9030242) · [Risk-aware energy management](https://doi.org/10.1109/ISGT-Europe47291.2020.9248769)
+
+**ATES-SG — Smart thermal grids with aquifer storage** | Doctoral research, 2014–2018
+
+This project explored seasonal thermal energy storage in urban areas. We studied how neighbouring storage systems interact and how distributed model predictive control can coordinate buildings and energy resources under uncertainty. My research also addressed distributed stochastic optimisation, probabilistic guarantees and privacy-preserving fault detection. The work was carried out at TU Delft within the NWO-supported ATES-SG project.
+
+Selected outputs: [Seasonal energy storage](https://doi.org/10.1016/j.apenergy.2019.03.110) · [Probabilistic energy management](https://doi.org/10.1109/TSG.2018.2834150) · [Distributed stochastic MPC](https://doi.org/10.3390/en14010023) · [Privacy-preserving fault diagnosis](https://doi.org/10.1016/j.ifacol.2018.09.703)
+
+**MOVES — Reserve scheduling with uncertain renewable generation** | Master's research, 2012–2013
+
+As part of the MOVES project at ETH Zürich, I studied how power systems can schedule reserves when renewable generation is uncertain. We developed computationally tractable stochastic optimisation formulations with probabilistic security guarantees. This work provided the starting point for my later research in networked systems.
+
+Selected outputs: [Reserve requirements in AC power systems](https://doi.org/10.1109/ISGTEurope.2013.6695354) · [Stochastic unit commitment and reserve scheduling](https://doi.org/10.23919/ECC.2013.6669532)
+
+## Publications
+
+My publications cover stochastic optimisation, control of networked systems, energy management and quantitative risk modelling. The following is my publication record as currently maintained on this website. Working manuscripts and other projects are listed separately from published work.
+
+[Google Scholar](https://scholar.google.com/citations?user=7JPAXgIAAAAJ&hl=en) · [Research code on GitHub](https://github.com/vahabr/research-lab)
+
+### Preprints and manuscripts
+
+- **V. Rostampour.** *Stabilising Lifetime PD Models under Forecast Uncertainty.* Preprint, 2025. [arXiv:2509.10586](https://arxiv.org/abs/2509.10586) · [Code](https://github.com/vahabr/research-lab/tree/main/lifetime-PD-AKF)
+- **V. Rostampour**, A. Takeda, T. Kanamori. *Vanishing Duality Gap in Uncertain Nonconvex Problems.* Working manuscript.
+- **V. Rostampour.** *Quantitative Interview Questions (QIQ V1.0).* Book project; not a published book.
+
+### Journal Articles
+
+#### 2021
+- **V. Rostampour**, T. Keviczky. *Distributed Stochastic MPC for Large-Scale Systems with Private and Common Uncertainty Sources.* Energies, 14(1), 23, 2021. [DOI: 10.3390/en14010023](https://doi.org/10.3390/en14010023)
+
+- **V. Rostampour**, R. Ferrari, A. H. Teixeira, T. Keviczky. *Privatized Distributed Anomaly Detection for Large-Scale Nonlinear Uncertain Systems.* IEEE Transactions on Automatic Control, 66(11):5299–5313, 2021. [DOI: 10.1109/TAC.2020.3040251](https://doi.org/10.1109/TAC.2020.3040251) [PDF](https://research.rug.nl/files/209557809/Privatized_Distributed_Anomaly_Detection_for_Large_Scale_Nonlinear_Uncertain_Systems_1_.pdf)
+
+#### 2020
+- **V. Rostampour**, T. Keviczky. *Demand Flexibility Management for Buildings-to-Grid Integration with Uncertain Generation.* Energies, 13(24):6532, 2020. [DOI: 10.3390/en13246532](https://doi.org/10.3390/en13246532)
+
+#### 2019
+- Z. Sun, **V. Rostampour**, M. Cao. *Self-Triggered Stochastic MPC for Linear Systems with Disturbances.* IEEE Control Systems Letters, 3(4):787–792, 2019. [DOI: 10.1109/LCSYS.2019.2918763](https://doi.org/10.1109/LCSYS.2019.2918763)
+
+- **V. Rostampour**, M. Jaxa-Rozen, M. Bloemendal, J. Kwakkel, T. Keviczky. *ATES Smart Grids: Large-Scale Seasonal Energy Storage as A Distributed Energy Management Solution.* Applied Energy, 242:624–639, 2019. [DOI: 10.1016/j.apenergy.2019.03.110](https://doi.org/10.1016/j.apenergy.2019.03.110)
+
+- **V. Rostampour**, O. ter Haar, T. Keviczky. *Distributed Stochastic Reserve Scheduling in AC Power Systems With Uncertain Generation.* IEEE Transactions on Power Systems, 34(2):1005–1020, 2019 (online 2018). [DOI: 10.1109/TPWRS.2018.2878888](https://doi.org/10.1109/TPWRS.2018.2878888)
+
+- **V. Rostampour**, T. Keviczky. *Probabilistic Energy Management for Building Climate Comfort in Smart Thermal Grids with Seasonal Storage Systems.* IEEE Transactions on Smart Grid, 10(4):3687–3697, 2019 (online 2018). [DOI: 10.1109/TSG.2018.2834150](https://doi.org/10.1109/TSG.2018.2834150) [arXiv:1611.03206](https://arxiv.org/abs/1611.03206) [PDF](https://arxiv.org/pdf/1611.03206)
+
+#### 2016
+- **V. Rostampour**, M. Jaxa-Rozen, M. Bloemendal, T. Keviczky. *Building Climate Energy Management in Smart Thermal Grids via Aquifer Thermal Energy Storage Systems.* Energy Procedia, 97:59–66, 2016. [DOI: 10.1016/j.egypro.2016.10.019](https://doi.org/10.1016/j.egypro.2016.10.019)
+
+### Conference Papers
+
+#### 2020
+- J. Venkatasubramanian, **V. Rostampour**, T.S. Badings, T. Keviczky. *Stochastic MPC for Energy Management in Smart Grids with CVaR as Penalty Function.* IEEE PES ISGT-Europe, 309–313, 2020. [DOI: 10.1109/ISGT-Europe47291.2020.9248769](https://doi.org/10.1109/ISGT-Europe47291.2020.9248769)
+
+#### 2019
+- **V. Rostampour**, T.S. Badings, J.M.A. Scherpen. *Buildings-to-Grid Integration with High Wind Power Penetration.* CDC, 2976–2981, Nice, 2019. [DOI: 10.1109/CDC40024.2019.9030242](https://doi.org/10.1109/CDC40024.2019.9030242)
+
+- T.S. Badings, **V. Rostampour**, J.M.A. Scherpen. *Distributed Building Energy Storage Units for Frequency Control Service in Power Systems.* IFAC SGRES, 52(4):228–233, Jeju, 2019. [DOI: 10.1016/j.ifacol.2019.08.190](https://doi.org/10.1016/j.ifacol.2019.08.190)
+
+#### 2018
+- S. Boersma, **V. Rostampour**, B. Doekemeijer, J.W. van Wingerden, T. Keviczky. *A Model Predictive Wind Farm Controller with Linear Parameter-Varying Models.* IFAC NMPC, Madison, 2018. [DOI: 10.1016/j.ifacol.2018.11.020](https://doi.org/10.1016/j.ifacol.2018.11.020)
+
+- **V. Rostampour**, R. Ferrari, A. Teixeira, T. Keviczky. *Differentially-Private Distributed Fault Diagnosis for Large-Scale Nonlinear Uncertain Systems.* IFAC SAFEPROCESS, 51(24):975–982, Warsaw, 2018. [DOI: 10.1016/j.ifacol.2018.09.703](https://doi.org/10.1016/j.ifacol.2018.09.703)
+
+- S. Boersma, **V. Rostampour**, B. Doekemeijer, J.W. van Wingerden. *A Constrained Model Predictive Wind Farm Controller Providing Active Power Control: LES Study.* TORQUE Conference, IOP Journal of Physics: Conf. Series, Milan, 2018. [DOI: 10.1088/1742-6596/1037/3/032023](https://doi.org/10.1088/1742-6596/1037/3/032023)
+
+- **V. Rostampour**, T. Keviczky. *Distributed Stochastic Model Predictive Control Synthesis for Large-Scale Uncertain Linear Systems.* ACC, 2071–2077, Milwaukee, 2018. [DOI: 10.23919/ACC.2018.8431452](https://doi.org/10.23919/ACC.2018.8431452) [arXiv:1703.06273](https://arxiv.org/abs/1703.06273) [PDF](https://arxiv.org/pdf/1703.06273)
+
+#### 2017
+- **V. Rostampour**, O. t. Haar, T. Keviczky. *Tractable Reserve Scheduling in AC Power Systems With Uncertain Wind Power Generation.* CDC, 2647–2654, Melbourne, 2017. [DOI: 10.1109/CDC.2017.8264043](https://doi.org/10.1109/CDC.2017.8264043)
+
+- **V. Rostampour**, T. Keviczky. *Energy Management for Building Climate Comfort in Uncertain Smart Thermal Grids with ATES.* IFAC World Congress, 50(1):13698–13705, Toulouse, 2017. [DOI: 10.1016/j.ifacol.2017.08.2170](https://doi.org/10.1016/j.ifacol.2017.08.2170)
+
+- **V. Rostampour**, R. Ferrari, T. Keviczky. *A Set Based Probabilistic Approach to Threshold Design for Optimal Fault Detection.* ACC, 5422–5429, Seattle, 2017. [DOI: 10.23919/ACC.2017.7963798](https://doi.org/10.23919/ACC.2017.7963798)
+
+- **V. Rostampour**, M. Bloemendal, T. Keviczky. *MPC of GSHP coupled with ATES System in Heating and Cooling Networks of a Building.* IEA Heat Pump Conference, Rotterdam, 2017. [PDF](https://resolver.tudelft.nl/uuid:95255ef7-7267-421a-b3ea-7b701c6064d9)
+
+- M. Bloemendal, M. Jaxa-Rozen, **V. Rostampour**. *Use it or Lose it: Adaptive Governance of Aquifers with ATES.* IEA Heat Pump Conference, Rotterdam, 2017. [PDF](https://pure.tudelft.nl/ws/portalfiles/portal/26286147/20170518_HPC_Bloemendal.pdf)
+
+#### 2016
+- **V. Rostampour**, D. Adzkiya, S. Soudjani, B. De Schutter, T. Keviczky. *Chance Constrained Model Predictive Controller Synthesis for Stochastic Max-Plus Linear Systems.* IEEE SMC, 3581–3588, Budapest, 2016. [DOI: 10.1109/SMC.2016.7844789](https://doi.org/10.1109/SMC.2016.7844789)
+
+- **V. Rostampour**, M. Bloemendal, M. Jaxa-Rozen, T. Keviczky. *A Control-Oriented Model For Combined Building Climate Comfort and Aquifer Thermal Energy Storage System.* EGC, Strasbourg, 2016. [PDF](https://resolver.tudelft.nl/uuid:47a49a2f-32a9-42e7-b81c-15ddf796a54c)
+
+- M. Jaxa-Rozen, M. Bloemendal, **V. Rostampour**, J. Kwakkel. *Assessing the sustainable application of Aquifer Thermal Energy Storage.* EGC, Strasbourg, 2016. [PDF](https://resolver.tudelft.nl/uuid:097993e6-2b33-43cd-8aab-c7f0798ce1db)
+
+- **V. Rostampour**, T. Keviczky. *Robust Randomized Model Predictive Control for Energy Balance in Smart Thermal Grids.* ECC, 1201–1208, Aalborg, 2016. [DOI: 10.1109/ECC.2016.7810453](https://doi.org/10.1109/ECC.2016.7810453)
+
+#### 2015
+- **V. Rostampour**, P. Mohajerin Esfahani, T. Keviczky. *Stochastic Nonlinear Model Predictive Control of an Uncertain Batch Polymerisation Reactor.* IFAC NMPC, 540–545, Seville, 2015. [DOI: 10.1016/j.ifacol.2015.11.334](https://doi.org/10.1016/j.ifacol.2015.11.334)
+
+#### 2013
+- **V. Rostampour**, K. Margellos, M. Vrakopoulou, M. Prandini, G. Andersson, J. Lygeros. *Reserve Requirements in AC Power Systems With Uncertain Generation.* IEEE ISGT-Europe, 1–5, Copenhagen, 2013. [DOI: 10.1109/ISGTEurope.2013.6695354](https://doi.org/10.1109/ISGTEurope.2013.6695354)
+
+- K. Margellos, **V. Rostampour**, M. Vrakopoulou, M. Prandini, G. Andersson, J. Lygeros. *Stochastic Unit Commitment and Reserve Scheduling: A Tractable Formulation with Probabilistic Certificates.* ECC, 2513–2518, Zürich, 2013. [DOI: 10.23919/ECC.2013.6669532](https://doi.org/10.23919/ECC.2013.6669532)
+
+### Books & Chapters
+
+#### 2019
+- **Rostampour, Vahab**, Ter Haar, Ole, Keviczky, Tamas. *Computationally tractable reserve scheduling for AC power systems with wind power generation.* In Palensky et al. (eds), Springer, Cham, 2019. [DOI: 10.1007/978-3-030-00057-8_10](https://doi.org/10.1007/978-3-030-00057-8_10)
+
+- **Rostampour, Vahab**, Ananduta, Wicak, Keviczky, Tamas. *Distributed stochastic thermal energy management in smart thermal grids.* In Palensky et al. (eds), Springer, Cham, 2019. [DOI: 10.1007/978-3-030-00057-8_7](https://doi.org/10.1007/978-3-030-00057-8_7)
+
+### Theses
+
+- **PhD, 2018.** *Distributed Data-Driven Decision Making in Uncertain Networked Systems with Applications in Smart Energy Systems.* Delft University of Technology. [DOI](https://doi.org/10.4233/uuid:b620d797-9e41-4ea4-8fd2-6375aab609a9)
+- **MSc, 2013.** *Tractable Reserve Scheduling Formulations for Power Systems with Uncertain Generation.* Politecnico di Milano and ETH Zürich. [PDF](https://www.politesi.polimi.it/retrieve/a81cb05a-5e53-616b-e053-1605fe0a889a/MasterThesisReport.pdf)
+- **BSc, 2008.** *Web-Based Control Technologies for Smart Building Automations.*
+
+## Teaching
+
+Teaching has always been a way for me to deepen my own understanding. I enjoy explaining mathematical ideas through examples, exercises and practical problems. During my academic career, I contributed to graduate-level courses through lectures, tutorials, assignment design, student supervision and assessment.
+
+### University of Groningen
+
+| Course | Contribution |
+|---|---|
+| Stochastic Programming (2019) | Lectures, problem-solving sessions and assignments on optimisation under uncertainty, scenario formulations and decomposition. |
+| Mechatronics (2018) | Supervision of project-based exercises connecting modelling, hardware, software and control. |
+
+### Delft University of Technology
+
+| Course | Contribution |
+|---|---|
+| Networked and Distributed Control Systems (SC42100, 2017 and 2018) | Co-instructor; exercise sessions and tutorials on linear matrix inequalities and semidefinite programming. |
+| Knowledge-Based Control Systems (SC4081, 2015 and 2016) | Teaching assistant; managed the literature assignment, assessed student work and organised the final student symposium. |
+
+### Quantitative education today
+
+I am continuing my interest in teaching through [Quant with Vahab](https://quantwithvahab.com/). The platform brings together quantitative finance, risk modelling and systems thinking, with an emphasis on building intuition through practical examples and computational tools. It is a separate learning platform and remains under development.
+
+## Awards & Research Visits
+
+### Academic recognition
+
+- **2018 — Paul M. Frank Award, Honourable Mention (finalist).** IFAC SAFEPROCESS, Warsaw. Recognised for the paper *Differentially-Private Distributed Fault Diagnosis for Large-Scale Nonlinear Uncertain Systems*. [Paper](https://doi.org/10.1016/j.ifacol.2018.09.703) · [Announcement](https://www.dcsc.tudelft.nl/~vrostampour/index_main)
+
+### Research visits
+
+| Period | Host institution |
+|---|---|
+| 2018 and 2019 | AIP, Tokyo, Japan |
+| 2016 | CORE, Université catholique de Louvain, Belgium |
+| 2012–2013 | Automatic Control Laboratory (IfA), ETH Zürich, Switzerland |
+
+### Scholarships and research support
+
+- Research visit support — AIP Tokyo (2018 and 2019).
+- MSc scholarship — Politecnico di Milano.
+- MSc research visit support — ETH Zürich.
+
+These experiences introduced me to different research cultures and ways of approaching mathematical problems. They remain an important part of how I think about collaboration and research today.

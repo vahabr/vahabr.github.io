@@ -14,23 +14,13 @@ website:
     left:
       - text: Home
         href: index.qmd
-      - text: Academic Experience
-        menu:
-          - text: Research
-            href: researchProjects.qmd
-          - text: Publications
-            href: publications.qmd
-          - text: Teaching
-            href: teaching.qmd
-      - text: Professional Experience
+      - text: Academic
+        href: academic.qmd
+      - text: Professional
         href: "index.qmd#what-has-shaped-me"
       - text: Writing
-        menu:
-          - text: All Writing
-            href: posts/index.qmd
-          - text: Reading Notes
-            href: book-club.qmd
-      - text: Quant with Vahab
+        href: posts/index.qmd
+      - text: QWV Platform
         href: "https://quantwithvahab.com/"
     right:
       - icon: github
