@@ -13,10 +13,10 @@ image: ../img/TheTripplePackage.jpg
 
 *Reading note on The Triple Package by Amy Chua and Jed Rubenfeld.*
 
-::: {.book-reading-intro}
+::: {.book-reading-intro style="display: flow-root;"}
 
 ```{=html}
-<img class="book-reading-cover" src="../img/TheTripplePackage.jpg" alt="Book cover: The Triple Package">
+<img class="book-reading-cover" width="145" height="210" style="display: block; float: right; width: clamp(110px, 24vw, 145px) !important; max-width: 40% !important; height: clamp(160px, 34.8vw, 210px) !important; max-height: 210px !important; aspect-ratio: auto !important; object-fit: contain !important; object-position: center top !important; margin: 0 0 1rem 1.25rem;" src="../img/TheTripplePackage.jpg" alt="Book cover: The Triple Package">
 ```
 
 The idea that stayed with me is the tension between ambition and insecurity. Chua and Rubenfeld argue that confidence, a sense of inadequacy and impulse control can combine to motivate achievement. I find that psychological tension interesting, even though I am sceptical about applying it to entire cultural groups.

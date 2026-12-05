@@ -13,10 +13,10 @@ image: ../img/ZeroOne.jpg
 
 *Reading note on Zero to One by Peter Thiel with Blake Masters.*
 
-::: {.book-reading-intro}
+::: {.book-reading-intro style="display: flow-root;"}
 
 ```{=html}
-<img class="book-reading-cover" src="../img/ZeroOne.jpg" alt="Book cover: Zero to One">
+<img class="book-reading-cover" width="145" height="210" style="display: block; float: right; width: clamp(110px, 24vw, 145px) !important; max-width: 40% !important; height: clamp(160px, 34.8vw, 210px) !important; max-height: 210px !important; aspect-ratio: auto !important; object-fit: contain !important; object-position: center top !important; margin: 0 0 1rem 1.25rem;" src="../img/ZeroOne.jpg" alt="Book cover: Zero to One">
 ```
 
 The question I find most valuable in this book is whether an idea creates something genuinely different or merely improves what already exists. Thiel uses the distinction between going from zero to one and going from one to many to explain his view of technological progress.

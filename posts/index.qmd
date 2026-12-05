@@ -18,6 +18,46 @@ listing:
   feed: true
 ---
 
+```{=html}
+<style>
+/* Override Quarto's default cropping in the rendered Writing page. */
+#quarto-document-content .quarto-listing .quarto-post .thumbnail {
+  flex: 0 0 auto !important;
+  width: 95px !important;
+  max-width: 95px !important;
+  align-self: flex-start;
+  overflow: visible !important;
+}
+#quarto-document-content .quarto-listing .quarto-post .thumbnail > a {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+#quarto-document-content .quarto-listing .quarto-post .thumbnail img {
+  display: block;
+  width: 95px !important;
+  max-width: 100% !important;
+  height: 140px !important;
+  max-height: 140px !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+}
+@media (max-width: 575.98px) {
+  #quarto-document-content .quarto-listing .quarto-post .thumbnail {
+    width: 78px !important;
+    max-width: 78px !important;
+  }
+  #quarto-document-content .quarto-listing .quarto-post .thumbnail img {
+    width: 78px !important;
+    height: 116px !important;
+    max-height: 116px !important;
+  }
+}
+</style>
+```
+
 I write to understand things better.
 
 This is a space for ideas, questions and reflections that emerge from my research, professional experience, reading and curiosity.

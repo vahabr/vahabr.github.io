@@ -13,10 +13,10 @@ image: ../img/HappinessProject.jpg
 
 *Reading note on The Happiness Project by Gretchen Rubin.*
 
-::: {.book-reading-intro}
+::: {.book-reading-intro style="display: flow-root;"}
 
 ```{=html}
-<img class="book-reading-cover" src="../img/HappinessProject.jpg" alt="Book cover: The Happiness Project">
+<img class="book-reading-cover" width="145" height="210" style="display: block; float: right; width: clamp(110px, 24vw, 145px) !important; max-width: 40% !important; height: clamp(160px, 34.8vw, 210px) !important; max-height: 210px !important; aspect-ratio: auto !important; object-fit: contain !important; object-position: center top !important; margin: 0 0 1rem 1.25rem;" src="../img/HappinessProject.jpg" alt="Book cover: The Happiness Project">
 ```
 
 I find the central idea of this book appealing because it starts with ordinary life. Rubin does not set out to change everything. Instead, she spends a year experimenting with small changes in how she lives, works and relates to other people.

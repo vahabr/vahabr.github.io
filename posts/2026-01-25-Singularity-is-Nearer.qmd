@@ -13,10 +13,10 @@ image: ../img/singularity_nearer.jpg
 
 *Reading note on The Singularity Is Nearer by Ray Kurzweil.*
 
-::: {.book-reading-intro}
+::: {.book-reading-intro style="display: flow-root;"}
 
 ```{=html}
-<img class="book-reading-cover" src="../img/singularity_nearer.jpg" alt="Book cover: The Singularity Is Nearer">
+<img class="book-reading-cover" width="145" height="210" style="display: block; float: right; width: clamp(110px, 24vw, 145px) !important; max-width: 40% !important; height: clamp(160px, 34.8vw, 210px) !important; max-height: 210px !important; aspect-ratio: auto !important; object-fit: contain !important; object-position: center top !important; margin: 0 0 1rem 1.25rem;" src="../img/singularity_nearer.jpg" alt="Book cover: The Singularity Is Nearer">
 ```
 
 Kurzweil argues that technological progress can accelerate as earlier advances make later advances possible. He extends this idea to artificial intelligence, biology, health and deeper integration between humans and machines.
