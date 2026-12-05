@@ -59,6 +59,7 @@ listing:
   display: block;
   white-space: nowrap;
   font: inherit;
+  font-weight: 400;
   margin-top: .2rem;
 }
 #quarto-document-content .personal-slogan {
