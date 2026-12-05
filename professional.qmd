@@ -7,7 +7,7 @@ toc-title: "On this page"
 toc-depth: 2
 ---
 
-My professional journey has taken me from academic research into quantitative finance. I wanted to understand how mathematical ideas are used when decisions have real financial and operational consequences.
+My professional journey has taken me from **academic research into quantitative finance**. I wanted to understand how mathematical ideas are used when decisions have real financial and operational consequences.
 
 Working in banking introduced me to a different side of quantitative modelling. A model needs to be mathematically sound, but it must also work within a larger system of data, technology, regulation and human judgement. This experience has shaped my interest in financial risk, quantitative methods and the development of practical analytical systems.
 
@@ -17,15 +17,15 @@ Working in banking introduced me to a different side of quantitative modelling. 
 
 *July 2023 – December 2025 · Zürich, Switzerland*
 
-At UBS, I worked in model risk management, with a focus on credit impairment models under IFRS 9 and CECL. My responsibilities included independent assessment of model methodology, assumptions, data, implementation and performance.
+At UBS, I worked in model risk management, with a focus on **credit impairment models under IFRS 9 and CECL**. My responsibilities included independent assessment of model methodology, assumptions, data, implementation and performance.
 
-A significant part of my work involved the integration of modelling frameworks following the acquisition of Credit Suisse. I led quantitative validation workstreams related to impairment models and worked with colleagues across model development, risk management and governance. This gave me experience in managing technical complexity during a major institutional transformation.
+A significant part of my work involved the **integration of modelling frameworks** following the acquisition of Credit Suisse. I led quantitative validation workstreams related to impairment models and worked with colleagues across model development, risk management and governance. This gave me experience in managing technical complexity during a major institutional transformation.
 
 ### Credit Suisse — Senior Quantitative Analyst
 
 *August 2021 – June 2023 · Zürich, Switzerland*
 
-My work at Credit Suisse centred on the independent validation of credit risk models, including impairment and stress-testing models. I assessed model design, estimation methods, forecast sensitivity and the reliability of quantitative results.
+My work at Credit Suisse centred on the **independent validation of credit risk models**, including impairment and stress-testing models. I assessed model design, estimation methods, forecast sensitivity and the reliability of quantitative results.
 
 Alongside the technical work, I coordinated validation activities, guided colleagues and worked with model owners and developers to resolve methodological and implementation issues. I learned how to communicate complex quantitative findings in a way that supports practical decisions.
 
@@ -33,7 +33,7 @@ Alongside the technical work, I coordinated validation activities, guided collea
 
 *January 2020 – July 2021 · Amsterdam, Netherlands*
 
-At ABN AMRO, I worked on the validation of regulatory credit risk models, particularly within the Pillar 1 Advanced Internal Ratings-Based (AIRB) framework. My work covered model performance, back-testing, calibration, data quality and regulatory requirements.
+At ABN AMRO, I worked on the validation of regulatory credit risk models, particularly within the Pillar 1 **Advanced Internal Ratings-Based (AIRB) framework**. My work covered model performance, back-testing, calibration, data quality and regulatory requirements.
 
 I also developed Python-based analytical tools to support quantitative assessments and reporting. This was an important transition from academic research into a regulated financial environment. It helped me understand the relationship between statistical evidence, model risk and regulatory expectations.
 
@@ -45,11 +45,11 @@ The following areas illustrate the kind of work I have been involved in. I descr
 
 Integrating modelling frameworks is not simply a matter of combining two sets of models. Differences in methodology, data, implementation and governance need to be understood before meaningful decisions can be made.
 
-During the Credit Suisse integration at UBS, I led impairment-model validation workstreams and contributed to the assessment and alignment of modelling approaches. The experience taught me the importance of combining independent quantitative judgement with a clear understanding of the wider institutional context.
+During the Credit Suisse integration at UBS, I **led impairment-model validation workstreams** and contributed to the assessment and alignment of modelling approaches. The experience taught me the importance of combining independent quantitative judgement with a clear understanding of the wider institutional context.
 
 ### Independent model assessment
 
-A central part of my banking career has been the independent review of financial risk models. This includes examining the theoretical foundations of a model, its statistical properties, its sensitivity to changing economic conditions and the quality of its implementation.
+A central part of my banking career has been the **independent review of financial risk models**. This includes examining the theoretical foundations of a model, its statistical properties, its sensitivity to changing economic conditions and the quality of its implementation.
 
 I have worked with probability of default (PD), loss given default (LGD) and exposure at default (EAD) models, as well as credit impairment and stress-testing frameworks. I am particularly interested in the distinction between a model that performs well on historical data and one that remains useful when conditions change.
 
@@ -57,15 +57,15 @@ I have worked with probability of default (PD), loss given default (LGD) and exp
 
 Quantitative work rarely takes place in isolation. It requires communication between specialists with different responsibilities and perspectives.
 
-I have led small quantitative teams and coordinated analytical workstreams involving model owners, developers, risk specialists and other stakeholders. My approach is to establish a clear understanding of the problem, encourage independent thinking and make sure that technical conclusions lead to understandable recommendations.
+I have **led small quantitative teams** and coordinated analytical workstreams involving model owners, developers, risk specialists and other stakeholders. My approach is to establish a clear understanding of the problem, encourage independent thinking and make sure that technical conclusions lead to understandable recommendations.
 
 ### Analytical tools and reproducible work
 
-I enjoy developing tools that make complex analyses easier to perform, review and repeat. In banking, this has included Python-based validation routines, statistical tests, scenario analysis and reporting workflows.
+I enjoy developing tools that make complex analyses easier to perform, review and repeat. In banking, this has included **Python-based validation routines**, statistical tests, scenario analysis and reporting workflows.
 
-My interest extends beyond individual scripts. I want to understand how data, models and software can work together as reliable analytical systems. Reproducibility and transparency are particularly important to me when results are used to support decisions.
+My interest extends beyond individual scripts. I want to understand how data, models and software can work together as **reliable analytical systems**. Reproducibility and transparency are particularly important to me when results are used to support decisions.
 
-## Quantitative & Technical Practice
+## Quant & Technical Practice
 
 My technical interests have developed through both academic research and professional practice. I tend to approach them as a connected set of capabilities rather than a collection of individual tools.
 
@@ -83,7 +83,7 @@ Although much of my professional experience has been in credit risk, the underly
 
 ### Quantitative finance
 
-I have continued to develop my knowledge of financial mathematics through the Certificate in Quantitative Finance (CQF) programme as a CQF Delegate. My studies and independent learning have covered derivatives pricing, stochastic calculus, financial risk, portfolio theory and computational methods.
+I obtained the **Certificate in Quantitative Finance (CQF)** to deepen my knowledge of financial mathematics and its practical applications. My studies and independent learning have covered derivatives pricing, stochastic calculus, financial risk, portfolio theory and computational methods.
 
 I am particularly interested in how ideas from control theory and stochastic optimisation can contribute to financial decision-making. Portfolio dynamics, risk allocation and systematic investment strategies are natural areas in which to explore these connections.
 
@@ -91,7 +91,7 @@ I am particularly interested in how ideas from control theory and stochastic opt
 
 My interest in technology has grown from using software to support mathematical analysis towards understanding how entire analytical systems are designed and built.
 
-I am currently exploring data architecture, automation and the role of artificial intelligence in software development. I am interested not only in what these technologies can do, but also in how their results can be evaluated, how uncertainty can be made visible and where independent human judgement remains necessary.
+I am currently exploring **data architecture, automation and the role of artificial intelligence** in software development. I am interested not only in what these technologies can do, but also in how their results can be evaluated, how uncertainty can be made visible and where independent human judgement remains necessary.
 
 ### Learning through teaching
 
@@ -103,7 +103,7 @@ Through [Quant with Vahab](https://quantwithvahab.com/), I am developing a learn
 
 Working in financial institutions changed the way I think about mathematical models.
 
-In academic research, we often focus on whether a method is mathematically sound. In practice, this is only one part of the problem. A model must also be understandable, reliable, maintainable and useful to the people making decisions.
+In academic research, we often focus on whether a method is mathematically sound. In practice, this is only one part of the problem. A model must also be **understandable, reliable, maintainable and useful** to the people making decisions.
 
 My experience has taught me to look beyond the model itself. I want to understand the data behind it, the assumptions it relies on, the system in which it operates and the consequences of getting it wrong.
 
