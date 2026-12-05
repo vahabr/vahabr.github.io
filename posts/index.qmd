@@ -55,6 +55,12 @@ listing:
     max-height: 116px !important;
   }
 }
+
+/* The lifetime PD research note is intentionally text-only in the listing.
+   Quarto may otherwise infer a thumbnail from an image badge in the article. */
+#quarto-document-content .quarto-listing .quarto-post .thumbnail:has(a[href$="2025-09-07-Lifetime-PD-AKF.html"]) {
+  display: none !important;
+}
 </style>
 ```
 
@@ -65,6 +71,3 @@ This is a space for ideas, questions and reflections that emerge from my researc
 My interests span mathematics, finance, engineering, technology and personal development. I am particularly interested in the connections between these areas and what we can learn by looking beyond the boundaries of individual disciplines.
 
 Some of the ideas shared here are well developed. Others are still evolving. I see writing as a way to question my own understanding, explore different perspectives and document how my thinking changes over time.
-
-You can also explore my [book collection](../book-club.qmd). [Earlier announcements and updates](archive.qmd) are kept separately in the archive.
-
