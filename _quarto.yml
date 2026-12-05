@@ -14,16 +14,24 @@ website:
     left:
       - text: Home
         href: index.qmd
-      - text: Teaching
-        href: teaching.qmd
-      - text: Research
-        href: researchProjects.qmd
-      - text: Publications
-        href: publications.qmd
-      - text: Founder
-        href: founder.qmd
-      - text: Book Club
-        href: book-club.qmd
+      - text: Academic Experience
+        menu:
+          - text: Research
+            href: researchProjects.qmd
+          - text: Publications
+            href: publications.qmd
+          - text: Teaching
+            href: teaching.qmd
+      - text: Professional Experience
+        href: "index.qmd#what-has-shaped-me"
+      - text: Writing
+        menu:
+          - text: All Writing
+            href: posts/index.qmd
+          - text: Reading Notes
+            href: book-club.qmd
+      - text: Quant with Vahab
+        href: "https://quantwithvahab.com/"
     right:
       - icon: github
         href: "https://github.com/vahabr"
