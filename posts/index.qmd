@@ -20,6 +20,17 @@ listing:
 
 ```{=html}
 <style>
+/* Separate the introduction from the chronological article list. */
+#quarto-document-content .quarto-listing {
+  margin-top: 2.25rem !important;
+}
+/* Quarto inserts empty thumbnail containers for text-only articles.
+   Hide the entire container, including its reserved width and flex gap.
+   Preserve both normal and lazy-loaded book cover images. */
+#quarto-document-content .quarto-listing .quarto-post .thumbnail:not(:has(img[src], img[data-src])) {
+  display: none !important;
+}
+
 /* Override Quarto's default cropping in the rendered Writing page. */
 #quarto-document-content .quarto-listing .quarto-post .thumbnail {
   flex: 0 0 auto !important;
