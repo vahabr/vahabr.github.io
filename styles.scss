@@ -202,45 +202,69 @@ img.avatar {
   }
   
 
-/* Writing: chronological entries with complete, uncropped book covers. */
+/* Writing: consistent thumbnail boxes, with the entire image visible. */
 #listing-writing-list .quarto-post .thumbnail {
-  flex: 0 0 100px;
-  width: 100px;
-  max-width: 100px;
+  flex: 0 0 95px !important;
+  width: 95px !important;
+  max-width: 95px !important;
+  min-width: 0;
+  align-self: flex-start;
+  overflow: visible !important;
 }
-#listing-writing-list .quarto-post .thumbnail img {
-  width: 100% !important;
+#listing-writing-list .quarto-post .thumbnail > a {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  overflow: visible !important;
+}
+#listing-writing-list .quarto-post .thumbnail img,
+#listing-writing-list .quarto-post img.thumbnail-image {
+  display: block;
+  width: 95px !important;
+  max-width: 100% !important;
   height: 140px !important;
+  max-height: 140px !important;
+  aspect-ratio: auto !important;
   object-fit: contain !important;
-  object-position: top center;
+  object-position: center top !important;
 }
 #listing-writing-list .quarto-post .thumbnail:not(:has(img[src])) {
   display: none;
 }
-/* Reading articles: keep the cover alongside the opening paragraphs. */
+
+/* Reading articles: use the same small, uncropped cover box in every post. */
 .book-reading-intro {
   display: flow-root;
 }
-.book-reading-intro .book-reading-cover {
+.book-reading-intro img.book-reading-cover {
+  display: block;
   float: right;
-  width: 30%;
-  max-width: 185px;
-  height: auto;
+  width: 145px !important;
+  max-width: 145px !important;
+  height: 210px !important;
+  max-height: 210px !important;
+  aspect-ratio: auto !important;
   margin: 0 0 1rem 1.5rem;
-  object-fit: contain;
+  object-fit: contain !important;
+  object-position: center top;
 }
 @media (max-width: 575.98px) {
   #listing-writing-list .quarto-post .thumbnail {
-    flex-basis: 78px;
-    width: 78px;
-    max-width: 78px;
+    flex-basis: 78px !important;
+    width: 78px !important;
+    max-width: 78px !important;
   }
-  #listing-writing-list .quarto-post .thumbnail img {
-    height: 112px !important;
+  #listing-writing-list .quarto-post .thumbnail img,
+  #listing-writing-list .quarto-post img.thumbnail-image {
+    width: 78px !important;
+    height: 116px !important;
+    max-height: 116px !important;
   }
-  .book-reading-intro .book-reading-cover {
-    width: 32%;
-    max-width: 120px;
+  .book-reading-intro img.book-reading-cover {
+    width: 110px !important;
+    max-width: 110px !important;
+    height: 160px !important;
+    max-height: 160px !important;
     margin-left: .85rem;
   }
 }
