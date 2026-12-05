@@ -3,13 +3,16 @@ title: "Writing"
 page-layout: article
 toc: false
 listing:
+  id: writing-list
   contents: "20*.qmd"
   sort: "date desc"
   type: default
-  fields: [date, title, description, categories]
-  categories: true
+  fields: [date, title, description, image]
+  image-align: left
+  image-height: "140px"
+  categories: false
   sort-ui: false
-  filter-ui: true
+  filter-ui: false
   exclude:
     title: "Archive:*"
   feed: true
@@ -23,5 +26,5 @@ My interests span mathematics, finance, engineering, technology and personal dev
 
 Some of the ideas shared here are well developed. Others are still evolving. I see writing as a way to question my own understanding, explore different perspectives and document how my thinking changes over time.
 
-Browse by category or search for a topic. You can also explore my [book collection](../book-club.qmd). [Earlier announcements and updates](archive.qmd) are kept separately in the archive.
+You can also explore my [book collection](../book-club.qmd). [Earlier announcements and updates](archive.qmd) are kept separately in the archive.
 

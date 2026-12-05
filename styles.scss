@@ -201,3 +201,46 @@ img.avatar {
     .columns { gap: 1.25rem; align-items: center; }
   }
   
+
+/* Writing: chronological entries with complete, uncropped book covers. */
+#listing-writing-list .quarto-post .thumbnail {
+  flex: 0 0 100px;
+  width: 100px;
+  max-width: 100px;
+}
+#listing-writing-list .quarto-post .thumbnail img {
+  width: 100% !important;
+  height: 140px !important;
+  object-fit: contain !important;
+  object-position: top center;
+}
+#listing-writing-list .quarto-post .thumbnail:not(:has(img[src])) {
+  display: none;
+}
+/* Reading articles: keep the cover alongside the opening paragraphs. */
+.book-reading-intro {
+  display: flow-root;
+}
+.book-reading-intro .book-reading-cover {
+  float: right;
+  width: 30%;
+  max-width: 185px;
+  height: auto;
+  margin: 0 0 1rem 1.5rem;
+  object-fit: contain;
+}
+@media (max-width: 575.98px) {
+  #listing-writing-list .quarto-post .thumbnail {
+    flex-basis: 78px;
+    width: 78px;
+    max-width: 78px;
+  }
+  #listing-writing-list .quarto-post .thumbnail img {
+    height: 112px !important;
+  }
+  .book-reading-intro .book-reading-cover {
+    width: 32%;
+    max-width: 120px;
+    margin-left: .85rem;
+  }
+}

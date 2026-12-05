@@ -2,7 +2,6 @@
 title: "What I learned from Beyond Entrepreneurship 2.0"
 date: 2025-09-03
 date-modified: 2026-12-05
-categories: ["Reading Notes"]
 description: "Building organisations that endure rather than depend on one person."
 page-layout: article
 toc: true
@@ -14,9 +13,15 @@ image: ../img/BE2.jpg
 
 *Reading note on Beyond Entrepreneurship 2.0 by Jim Collins and Bill Lazier.*
 
-![Book cover: Beyond Entrepreneurship 2.0](../img/BE2.jpg){width="145px" fig-align="left"}
+::: {.book-reading-intro}
+
+```{=html}
+<img class="book-reading-cover" src="../img/BE2.jpg" alt="Book cover: Beyond Entrepreneurship 2.0">
+```
 
 What interests me most about this book is its long-term view of leadership. Collins and Lazier are concerned less with how quickly a company grows and more with how it becomes an organisation that can endure.
+
+:::
 
 ## Building a system, not a dependency
 

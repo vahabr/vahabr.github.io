@@ -2,7 +2,6 @@
 title: "Why sharing research matters"
 date: 2025-09-02
 date-modified: 2026-12-05
-categories: ["Perspectives"]
 description: "A research record helps people find ideas, understand evidence and build on earlier work."
 page-layout: article
 toc: true

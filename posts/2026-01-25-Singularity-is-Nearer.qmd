@@ -2,7 +2,6 @@
 title: "What I learned from The Singularity Is Nearer"
 date: 2026-01-25
 date-modified: 2026-12-05
-categories: ["Reading Notes"]
 description: "Technological progress as a possibility rather than an inevitable forecast."
 page-layout: article
 toc: true
@@ -14,11 +13,17 @@ image: ../img/singularity_nearer.jpg
 
 *Reading note on The Singularity Is Nearer by Ray Kurzweil.*
 
-![Book cover: The Singularity Is Nearer](../img/singularity_nearer.jpg){width="145px" fig-align="left"}
+::: {.book-reading-intro}
+
+```{=html}
+<img class="book-reading-cover" src="../img/singularity_nearer.jpg" alt="Book cover: The Singularity Is Nearer">
+```
 
 Kurzweil argues that technological progress can accelerate as earlier advances make later advances possible. He extends this idea to artificial intelligence, biology, health and deeper integration between humans and machines.
 
 I find the scale of the argument intellectually interesting. I am less convinced by the confidence with which specific dates and outcomes are presented.
+
+:::
 
 ## Exponential progress and its limits
 

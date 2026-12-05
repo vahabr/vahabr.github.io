@@ -1,6 +1,5 @@
 ---
 title: "Stabilising Lifetime PD Models under Forecast Uncertainty"
-categories: ["Research Notes"]
 description: "A research perspective on how macroeconomic forecast errors propagate through lifetime credit risk estimates."
 keywords:
   - Credit risk

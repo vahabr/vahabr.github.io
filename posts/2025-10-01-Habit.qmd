@@ -2,7 +2,6 @@
 title: "What I learned from The Power of Habit"
 date: 2025-10-01
 date-modified: 2026-12-05
-categories: ["Reading Notes"]
 description: "Thinking about behaviour as a system of triggers, routines and feedback."
 page-layout: article
 toc: true
@@ -14,9 +13,15 @@ image: ../img/PowerHabit.jpg
 
 *Reading note on The Power of Habit by Charles Duhigg.*
 
-![Book cover: The Power of Habit](../img/PowerHabit.jpg){width="145px" fig-align="left"}
+::: {.book-reading-intro}
+
+```{=html}
+<img class="book-reading-cover" src="../img/PowerHabit.jpg" alt="Book cover: The Power of Habit">
+```
 
 The most useful idea in Duhigg's book is the habit loop: a cue triggers a routine, and the routine produces a reward. It offers a simple way to understand why certain behaviours repeat even when we would prefer to act differently.
+
+:::
 
 ## Behaviour as a system
 

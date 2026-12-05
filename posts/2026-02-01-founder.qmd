@@ -2,7 +2,6 @@
 title: "Archive: What connects my applied ideas"
 date: 2026-02-01
 date-modified: 2026-12-05
-categories: ["Archive"]
 description: "A retrospective on finding a common direction across applied projects."
 page-layout: article
 toc: true

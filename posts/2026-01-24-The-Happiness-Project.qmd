@@ -2,7 +2,6 @@
 title: "What I learned from The Happiness Project"
 date: 2026-01-24
 date-modified: 2026-12-05
-categories: ["Reading Notes"]
 description: "Paying attention to the life we already have rather than always pursuing the next objective."
 page-layout: article
 toc: true
@@ -14,9 +13,15 @@ image: ../img/HappinessProject.jpg
 
 *Reading note on The Happiness Project by Gretchen Rubin.*
 
-![Book cover: The Happiness Project](../img/HappinessProject.jpg){width="145px" fig-align="left"}
+::: {.book-reading-intro}
+
+```{=html}
+<img class="book-reading-cover" src="../img/HappinessProject.jpg" alt="Book cover: The Happiness Project">
+```
 
 I find the central idea of this book appealing because it starts with ordinary life. Rubin does not set out to change everything. Instead, she spends a year experimenting with small changes in how she lives, works and relates to other people.
+
+:::
 
 ## Progress is not the only objective
 

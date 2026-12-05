@@ -2,7 +2,6 @@
 title: "What I learned from The Triple Package"
 date: 2025-10-14
 date-modified: 2026-12-05
-categories: ["Reading Notes"]
 description: "Ambition, discipline and the cost of constantly needing to prove oneself."
 page-layout: article
 toc: true
@@ -14,9 +13,15 @@ image: ../img/TheTripplePackage.jpg
 
 *Reading note on The Triple Package by Amy Chua and Jed Rubenfeld.*
 
-![Book cover: The Triple Package](../img/TheTripplePackage.jpg){width="145px" fig-align="left"}
+::: {.book-reading-intro}
+
+```{=html}
+<img class="book-reading-cover" src="../img/TheTripplePackage.jpg" alt="Book cover: The Triple Package">
+```
 
 The idea that stayed with me is the tension between ambition and insecurity. Chua and Rubenfeld argue that confidence, a sense of inadequacy and impulse control can combine to motivate achievement. I find that psychological tension interesting, even though I am sceptical about applying it to entire cultural groups.
+
+:::
 
 ## Ambition needs a direction
 

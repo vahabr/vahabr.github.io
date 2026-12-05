@@ -2,7 +2,6 @@
 title: "What I learned from Zero to One"
 date: 2025-09-03
 date-modified: 2026-12-05
-categories: ["Reading Notes"]
 description: "The difference between creating value and competing to do the same thing better."
 page-layout: article
 toc: true
@@ -14,9 +13,15 @@ image: ../img/ZeroOne.jpg
 
 *Reading note on Zero to One by Peter Thiel with Blake Masters.*
 
-![Book cover: Zero to One](../img/ZeroOne.jpg){width="145px" fig-align="left"}
+::: {.book-reading-intro}
+
+```{=html}
+<img class="book-reading-cover" src="../img/ZeroOne.jpg" alt="Book cover: Zero to One">
+```
 
 The question I find most valuable in this book is whether an idea creates something genuinely different or merely improves what already exists. Thiel uses the distinction between going from zero to one and going from one to many to explain his view of technological progress.
+
+:::
 
 ## Start with the problem
 
