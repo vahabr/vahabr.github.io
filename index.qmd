@@ -20,18 +20,19 @@ listing:
 
 ```{=html}
 <style>
-/* Homepage only: the name and portrait share one opening block. */
+/* Homepage only: use native top-level sections for Quarto’s table of contents. */
 #title-block-header {
   display: none;
 }
-.personal-home {
+#quarto-document-content {
+  width: 100%;
   max-width: 880px;
   margin-inline: auto;
   font-family: var(--bs-body-font-family, inherit);
   font-size: 1rem;
   line-height: 1.7;
 }
-.personal-home .personal-hero {
+#quarto-document-content .personal-hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 43%);
   align-items: start;
@@ -40,11 +41,11 @@ listing:
   margin-bottom: 1.9rem;
   border-bottom: 1px solid var(--bs-border-color, #dee2e6);
 }
-.personal-home .personal-hero-copy {
+#quarto-document-content .personal-hero-copy {
   min-width: 0;
   padding-top: 0;
 }
-.personal-home .personal-name {
+#quarto-document-content .personal-name {
   font-family: inherit;
   font-size: clamp(1.65rem, 2.7vw, 2rem);
   font-weight: 600;
@@ -54,13 +55,13 @@ listing:
   padding: 0;
   border: 0;
 }
-.personal-home .personal-credentials {
+#quarto-document-content .personal-credentials {
   display: block;
   white-space: nowrap;
   font: inherit;
   margin-top: .2rem;
 }
-.personal-home .personal-slogan {
+#quarto-document-content .personal-slogan {
   font-family: inherit;
   font-size: clamp(1.45rem, 2.5vw, 1.9rem);
   font-weight: 600;
@@ -68,20 +69,20 @@ listing:
   letter-spacing: -.02em;
   margin: 0 0 .75rem;
 }
-.personal-home .personal-disciplines {
+#quarto-document-content .personal-disciplines {
   font-family: inherit;
   font-size: .93rem;
   color: var(--bs-secondary-color, #6c757d);
   line-height: 1.6;
   margin: 0;
 }
-.personal-home .personal-intro {
+#quarto-document-content .personal-intro {
   font-family: inherit;
   font-size: 1rem;
   line-height: 1.65;
   margin: 1.6rem 0 0;
 }
-.personal-home .personal-portrait {
+#quarto-document-content .personal-portrait {
   display: block;
   width: 100%;
   height: auto;
@@ -91,12 +92,7 @@ listing:
   align-self: start;
   margin: 0;
 }
-.personal-home .personal-prose {
-  width: 100%;
-  max-width: none;
-  min-width: 0;
-}
-.personal-home .personal-prose h2 {
+#quarto-document-content h2 {
   font-family: inherit;
   font-size: 1.45rem;
   font-weight: 600;
@@ -106,26 +102,28 @@ listing:
   border-top: 1px solid var(--bs-border-color, #dee2e6);
   border-bottom: none;
 }
-.personal-home .personal-prose h2#who-i-am {
+#quarto-document-content section#who-i-am > h2,
+#quarto-document-content h2#who-i-am {
   margin-top: 0;
   padding-top: 0;
   border-top: 0;
+  border-bottom: 0;
 }
-.personal-home .personal-prose p {
+#quarto-document-content p {
   margin-bottom: 1rem;
 }
-.personal-home #home-writing,
-.personal-home #listing-home-writing {
+#quarto-document-content #home-writing,
+#quarto-document-content #listing-home-writing {
   margin: .7rem 0 1rem;
 }
-.personal-home #home-writing .listing-title,
-.personal-home #listing-home-writing .listing-title {
+#quarto-document-content #home-writing .listing-title,
+#quarto-document-content #listing-home-writing .listing-title {
   font-size: 1rem;
   font-weight: 500;
 }
 /* Keep policies in normal document flow, inside the same reading column.
    Do not use an aside, which Quarto can place in the page margin. */
-.personal-home .personal-prose .personal-policies {
+#quarto-document-content .personal-policies {
   display: block;
   position: static;
   float: none;
@@ -139,33 +137,31 @@ listing:
   font-size: .75rem;
   line-height: 1.5;
 }
-.personal-home .personal-prose .personal-policies p {
+#quarto-document-content .personal-policies p {
   margin: 0 0 .65rem;
 }
 @media (max-width: 680px) {
-  .personal-home .personal-hero {
+  #quarto-document-content .personal-hero {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
     padding-bottom: 1.4rem;
   }
-  .personal-home .personal-name {
+  #quarto-document-content .personal-name {
     margin-bottom: 1.8rem;
   }
-  .personal-home .personal-intro {
+  #quarto-document-content .personal-intro {
     margin-top: 1.25rem;
   }
-  .personal-home .personal-portrait {
+  #quarto-document-content .personal-portrait {
     max-width: 260px;
     justify-self: start;
   }
-  .personal-home .personal-prose h2 {
+  #quarto-document-content h2 {
     font-size: 1.3rem;
   }
 }
 </style>
 ```
-
-::::: {.personal-home}
 
 ```{=html}
 <div class="personal-hero">
@@ -178,8 +174,6 @@ listing:
   <img class="personal-portrait" src="img/profile.jpg" alt="Portrait of Vahab Rostampour">
 </div>
 ```
-
-:::: {.personal-prose}
 
 ## Who I am {#who-i-am}
 
@@ -237,7 +231,3 @@ Here are my most recent posts.
 **Privacy.** This website does not use cookies and does not require you to provide personal information to access its content. If you choose to contact me directly, any personal information you provide will be treated with care and will not be shared without your consent.
 
 :::
-
-::::
-
-:::::
