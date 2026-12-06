@@ -1,0 +1,24 @@
+---
+title: "What Makes a Quantitative Model Trustworthy?"
+date: 2026-09-08
+description: "Reflections on model risk management, quantitative model validation, reproducibility and the evidence needed to trust a financial model."
+page-layout: article
+toc: false
+image: false
+---
+
+During my years working with quantitative models, I have become increasingly interested in what makes a model trustworthy.
+
+Mathematical accuracy is important. But it is only one part of the problem.
+
+A model can perform well on historical data and still behave poorly when conditions change. It can produce convincing results without making clear which assumptions or data generated them.
+
+Working in model risk management taught me to look beyond the result itself. I want to understand how the problem was defined, how the data was prepared, why a particular method was selected and how the model was evaluated.
+
+I also find reproducibility particularly important. If we cannot reconstruct a result, explain why it changed or identify the conditions under which it becomes unreliable, our confidence in that result should be limited.
+
+This is one of the motivations behind my [Quant Model Playbook](https://quantwithvahab.com/writing/quant-model). I wanted to bring together the different stages of quantitative work, from defining the problem to developing, validating and delivering a model.
+
+For me, quantitative modelling is not just a mathematical activity. **It is a process of building evidence.**
+
+A trustworthy model does not need to be the most sophisticated one. It needs to be understood, tested and used with a clear awareness of its limitations.

@@ -1,0 +1,22 @@
+---
+title: "The Distance Between a Model and a Decision"
+date: 2026-09-07
+description: "A personal perspective on quantitative modelling, energy markets and the connection between mathematical models and practical decisions."
+page-layout: article
+toc: false
+image: false
+---
+
+One of the things I find interesting about quantitative finance is the distance between developing a mathematical model and actually using it to make a decision.
+
+A quantitative specialist may look at a problem through its mathematical structure. A trader may look at the same problem through its financial consequences. Both perspectives are important, but they do not always lead to the same questions.
+
+This becomes particularly interesting in energy markets. Electricity, gas and hydro assets are not simply financial instruments. They are physical systems with operational constraints, uncertain demand and decisions that evolve over time.
+
+Coming from control engineering, I find these problems particularly appealing. The value of an asset can depend not only on market prices but also on how it can be operated.
+
+What interests me is how we can bring these different perspectives together. A good quantitative model should help people understand the decisions available to them, the uncertainty they face and the consequences of their choices.
+
+This is one of the reasons I developed the [Desk–Quant Dialogue Playbook](https://quantwithvahab.com/writing/desk-quant) on Quant with Vahab. Through illustrative conversations, I wanted to explore how mathematical modelling, financial reasoning and practical decision-making can meet.
+
+For me, the real challenge is not simply producing a number. **It is understanding what that number means for the decision we need to make.**
