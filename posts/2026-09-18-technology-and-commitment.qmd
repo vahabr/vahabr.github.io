@@ -1,0 +1,25 @@
+---
+title: "When technology moves faster than our commitments"
+date: 2026-09-18
+date-modified: 2026-12-06
+description: "Why the mismatch between technological change and long-term financial commitments interests me."
+page-layout: article
+toc: false
+image: false
+---
+
+I started exploring this topic while looking at the rapid growth of AI companies, particularly Anthropic. Much of the discussion was about valuation and future revenue. What interested me more was the relationship between technological progress and the financial commitments needed to support it.
+
+AI models can change within months. Building data centres, securing electricity and committing capital can take years. We therefore have to make decisions today based on assumptions that may no longer hold tomorrow.
+
+This brought me back to a question that has guided much of my work in control engineering and financial risk: **how do we make decisions under uncertainty while preserving the ability to change them?**
+
+A long-term contract is not necessarily a long-term financial risk. What matters is how much of the commitment is irreversible and how quickly the company can adapt. Cancellation rights, the ability to redirect capacity and other forms of flexibility can change the economics considerably.
+
+I was also interested in how uncertainty can travel through a system. A compute commitment becomes revenue for another company. That revenue can support infrastructure investment and borrowing. Several financial decisions may eventually depend on the same assumption about future demand.
+
+For me, the interesting question is not whether AI is a bubble. It is whether our financial commitments are becoming more rigid while our understanding of the future remains uncertain.
+
+I explore the quantitative side of this question, including operating leverage and nonlinear downside, in my QWV note: [When technology moves faster than the contract](https://quantwithvahab.com/writing/technological-duration-ai-compute).
+
+*Companion reflection added on 6 December 2026 to my original QWV note dated 18 September 2026.*
