@@ -1,0 +1,24 @@
+---
+title: "What happens to yesterday's financial news?"
+date: 2026-12-06
+description: "A personal reflection on financial narratives, news attention and building a historical memory of how market thinking evolves."
+page-layout: article
+toc: false
+image: false
+---
+
+While working on my Market Intelligence Briefing, I began to wonder what happens to all the financial news we read. We spend time trying to understand what is happening today. But how often do we go back and examine how our understanding of a particular subject has changed?
+
+Take AI infrastructure as an example. At one point, the discussion might be about the demand for computing power. Later, it might be about the availability of electricity. Then the question becomes whether the revenues can justify the capital being invested. We are still discussing the same subject, but the economic argument has changed.
+
+This is what interests me. **I want to understand not only what markets are discussing, but how the questions behind those discussions evolve over time.**
+
+It is tempting to think that counting news articles is enough. But a topic receiving more attention does not necessarily mean that it has become more economically important. Nor does it tell us whether the argument behind it has changed.
+
+I find this distinction particularly interesting from a quantitative perspective. We need to be clear about what we are measuring before drawing conclusions from the numbers.
+
+This question motivated my work on MINT, an initial attempt to explore historical patterns of attention within my financial news archive. For now, it measures candidate mentions rather than validated narratives. I see it as a starting point for understanding how financial stories develop, not as a trading signal.
+
+I explore the methodological and quantitative aspects in my note on Quant with Vahab: [The Dynamics of Financial Narratives](https://quantwithvahab.com/writing/dynamics-of-financial-narratives).
+
+For me, the value of keeping a history of financial news is not necessarily that it helps us predict tomorrow. It may help us understand how we arrived at what we believe today.
