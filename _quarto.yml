@@ -83,4 +83,5 @@ format:
 
 resources:
   - img/
+  - robots.txt
 

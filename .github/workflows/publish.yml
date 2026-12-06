@@ -23,16 +23,23 @@ jobs:
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      # (Optional) enable if you execute Python/R in posts
-      # - uses: actions/setup-python@v5
-      #   with:
-      #     python-version: '3.x'
-      # - uses: r-lib/actions/setup-r@v2
-      #   with:
-      #     r-version: 'stable'
+      - name: Setup Python for SEO
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install SEO dependency and test
+        run: |
+          python -m pip install -r _scripts/requirements.txt
+          python -m unittest discover -s _scripts -p 'test_*.py'
 
       - name: Render site (fresh)
         run: quarto render --no-cache --execute-daemon=false
+
+      - name: Generate and validate search metadata
+        run: |
+          python _scripts/seo.py --output _site
+          python _scripts/seo.py --output _site --check
 
       - name: Upload artifact for Pages
         uses: actions/upload-pages-artifact@v3

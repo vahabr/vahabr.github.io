@@ -45,6 +45,18 @@ The working rules are in the raw HTML style block in `posts/index.qmd`, scoped t
 
 Keep the desktop thumbnail frame at **95 × 140 px**, and the mobile frame at **78 × 116 px**. Use `object-fit: contain !important`, not Quarto's default `cover`, and preserve the full image. Do not rely solely on the shared stylesheet: earlier attempts did not affect the live rendering.
 
+## Search visibility and SEO
+
+- Preserve the natural first-person writing style; SEO must not change the visible layout, add keyword lists, categories or promotional language.
+- Every dated writing article in `posts/` must have a meaningful, unique title, original ISO publication date (`date: YYYY-MM-DD`) and a concise, accurate `description` in YAML. Use the relevant subject terminology naturally. Optional `seo-description` can provide a more precise search snippet without changing the visible listing.
+- Use permanent URLs. Link relevant QWV technical articles or other genuinely related writing when appropriate; personal companion writing should add perspective, not duplicate the technical text.
+- Use original, relevant cover images only when appropriate. For text-only posts use `image: false`; do not add invented graphics for SEO.
+- Do not reintroduce global SEO descriptions, generic OG URLs or meta-keywords in `_includes/head.html`. Preserve the existing Google verification tag.
+- The publication workflow automatically runs `_scripts/seo.py` after Quarto render to generate page-specific descriptions, canonical URLs, social metadata, Person/ProfilePage and BlogPosting JSON-LD, robots.txt and a sitemap. All dated articles are included automatically, including historical reflections. The retired Founder page, empty QSL placeholder and announcement collection remain accessible but noindex; other existing public pages are retained.
+- For a local SEO build: install `python -m pip install -r _scripts/requirements.txt`, run `quarto render`, then `python _scripts/seo.py --output _site` and `python _scripts/seo.py --output _site --check`. The CI workflow runs unit tests and checks the actual rendered output before deployment.
+- Search Console sitemap: `https://vahabr.github.io/sitemap.xml`. Verify ownership and submit there if not already done. Indexing and rankings are controlled by the search engine, not the site. Do not claim that a page is indexed unless confirmed.
+- Publication dates shown to readers and search metadata must agree. Do not add visible modified dates or refresh dates merely for SEO.
+
 ## Publishing and verification
 
 - Keep changes focused. Do not alter unrelated pages or the navigation unless requested.
