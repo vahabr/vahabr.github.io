@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      sitemap_sha256: ${{ steps.sitemap.outputs.sha256 }}
     steps:
       - uses: actions/checkout@v4
 
@@ -41,6 +43,10 @@ jobs:
           python _scripts/seo.py --output _site
           python _scripts/seo.py --output _site --check
 
+      - name: Record sitemap checksum
+        id: sitemap
+        run: echo "sha256=$(sha256sum _site/sitemap.xml | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+
       - name: Upload artifact for Pages
         uses: actions/upload-pages-artifact@v3
         with:
@@ -56,3 +62,54 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Verify public sitemap and robots.txt
+        env:
+          EXPECTED_SITEMAP_SHA256: ${{ needs.build.outputs.sitemap_sha256 }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import os
+          import time
+          from urllib.request import Request, urlopen
+          from xml.etree import ElementTree as ET
+
+          base = "https://vahabr.github.io/"
+          expected = os.environ["EXPECTED_SITEMAP_SHA256"]
+          namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+          def get(path):
+              request = Request(base + path, headers={
+                  "User-Agent": "PersonalWebsite-DeploymentCheck/1.0",
+                  "Cache-Control": "no-cache",
+                  "Accept-Encoding": "identity",
+              })
+              with urlopen(request, timeout=15) as response:
+                  if response.status != 200:
+                      raise RuntimeError(f"{path}: HTTP {response.status}")
+                  data = response.read()
+                  print(f"{path}: HTTP {response.status}; {response.headers.get('Content-Type')}; {len(data)} bytes")
+                  return data
+
+          for attempt in range(1, 7):
+              try:
+                  data = get("sitemap.xml")
+                  root = ET.fromstring(data)
+                  urls = [entry.text for entry in root.findall(f"{namespace}url/{namespace}loc")]
+                  if root.tag != namespace + "urlset" or not urls:
+                      raise RuntimeError("Invalid or empty sitemap")
+                  if len(urls) != len(set(urls)) or not all(url and url.startswith(base) for url in urls):
+                      raise RuntimeError("Unexpected sitemap URLs")
+                  if hashlib.sha256(data).hexdigest() != expected:
+                      raise RuntimeError("Public sitemap does not match the generated deployment")
+                  robots = get("robots.txt").decode("utf-8")
+                  if f"Sitemap: {base}sitemap.xml" not in robots.splitlines():
+                      raise RuntimeError("Missing sitemap declaration in robots.txt")
+                  print(f"Public sitemap verified: {len(urls)} URLs, exact build checksum, valid XML.")
+                  break
+              except Exception as exc:
+                  print(f"Public SEO check attempt {attempt}/6: {exc}", flush=True)
+                  if attempt == 6:
+                      raise
+                  time.sleep(10)
+          PY
