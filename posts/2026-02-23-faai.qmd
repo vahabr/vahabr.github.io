@@ -1,7 +1,6 @@
 ---
 title: "Archive: Why analytical results need a history"
 date: 2026-02-23
-date-modified: 2026-12-05
 description: "A reflection on reproducibility, provenance and trust in investment analysis."
 page-layout: article
 toc: true

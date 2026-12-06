@@ -1,7 +1,6 @@
 ---
 title: "What I learned from The Power of Habit"
 date: 2025-10-01
-date-modified: 2026-12-05
 description: "Thinking about behaviour as a system of triggers, routines and feedback."
 page-layout: article
 toc: true

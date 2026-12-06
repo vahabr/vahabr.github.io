@@ -1,7 +1,6 @@
 ---
 title: "Archive: Predictability as a form of value"
 date: 2026-04-23
-date-modified: 2026-12-05
 description: "Why the design of a price can matter as much as its average level."
 page-layout: article
 toc: true

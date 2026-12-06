@@ -1,7 +1,6 @@
 ---
 title: "Why I started writing"
 date: 2025-09-01
-date-modified: 2026-12-05
 description: "Writing as a way to clarify ideas and document intellectual development."
 page-layout: article
 toc: true

@@ -1,7 +1,6 @@
 ---
 title: "What teaching quantitative finance means to me"
 date: 2026-02-15
-date-modified: 2026-12-05
 description: "Why mathematical intuition, practical computation and good questions belong together."
 page-layout: article
 toc: true

@@ -1,7 +1,6 @@
 ---
 title: "What I learned from The Happiness Project"
 date: 2026-01-24
-date-modified: 2026-12-05
 description: "Paying attention to the life we already have rather than always pursuing the next objective."
 page-layout: article
 toc: true

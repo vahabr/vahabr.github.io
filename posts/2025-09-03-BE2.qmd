@@ -1,7 +1,6 @@
 ---
 title: "What I learned from Beyond Entrepreneurship 2.0"
 date: 2025-09-03
-date-modified: 2026-12-05
 description: "Building organisations that endure rather than depend on one person."
 page-layout: article
 toc: true

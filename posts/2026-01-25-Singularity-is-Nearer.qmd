@@ -1,7 +1,6 @@
 ---
 title: "What I learned from The Singularity Is Nearer"
 date: 2026-01-25
-date-modified: 2026-12-05
 description: "Technological progress as a possibility rather than an inevitable forecast."
 page-layout: article
 toc: true

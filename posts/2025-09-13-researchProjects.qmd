@@ -1,7 +1,6 @@
 ---
 title: "Connecting research across disciplines"
 date: 2025-09-13
-date-modified: 2026-12-05
 description: "What research in energy systems and optimisation has in common with financial risk."
 page-layout: article
 toc: true

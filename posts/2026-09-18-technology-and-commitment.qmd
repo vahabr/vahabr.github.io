@@ -1,7 +1,6 @@
 ---
 title: "When technology moves faster than our commitments"
 date: 2026-09-18
-date-modified: 2026-12-06
 description: "Why the mismatch between technological change and long-term financial commitments interests me."
 page-layout: article
 toc: false
@@ -21,5 +20,3 @@ I was also interested in how uncertainty can travel through a system. A compute 
 For me, the interesting question is not whether AI is a bubble. It is whether our financial commitments are becoming more rigid while our understanding of the future remains uncertain.
 
 I explore the quantitative side of this question, including operating leverage and nonlinear downside, in my QWV note: [When technology moves faster than the contract](https://quantwithvahab.com/writing/technological-duration-ai-compute).
-
-*Companion reflection added on 6 December 2026 to my original QWV note dated 18 September 2026.*

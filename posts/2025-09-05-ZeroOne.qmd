@@ -1,7 +1,6 @@
 ---
 title: "What I learned from Zero to One"
 date: 2025-09-03
-date-modified: 2026-12-05
 description: "The difference between creating value and competing to do the same thing better."
 page-layout: article
 toc: true

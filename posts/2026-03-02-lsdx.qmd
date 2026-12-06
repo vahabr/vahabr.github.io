@@ -1,7 +1,6 @@
 ---
 title: "Archive: Looking beyond the price of an asset"
 date: 2026-03-02
-date-modified: 2026-12-05
 description: "A reflection on liquidity, collateral and the structure behind financial risk."
 page-layout: article
 toc: true

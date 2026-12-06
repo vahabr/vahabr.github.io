@@ -22,7 +22,6 @@ keywords:
   - transition-matrix projection
 image: false
 date: 2025-09-07
-date-modified: 2026-12-05
 page-layout: article
 toc: true
 execute:

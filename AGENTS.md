@@ -5,6 +5,7 @@ Read these instructions before changing the site. This is a Quarto website deplo
 ## Writing
 
 - Keep the Writing page a simple chronological list, newest first, with dates, titles and descriptions. Do not introduce filters, category labels or search controls unless requested.
+- Display only the publication date in writing articles. Do not add `date-modified` metadata or a separate modification-date note. Preserve the original date when revising existing articles.
 - Use the author's existing image assets in `img/`. Keep original publication dates and article URLs when revising posts.
 - Reading articles are personal perspectives, not lengthy chapter summaries. Preserve technical research material and avoid inventing personal experiences.
 - Historical announcements remain in `posts/archive.qmd` and must not be featured in the main Writing listing or the homepage's recent writing. Do not add a prominent archive or book collection invitation to the Writing introduction.

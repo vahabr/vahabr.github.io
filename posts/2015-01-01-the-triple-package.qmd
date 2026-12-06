@@ -1,7 +1,6 @@
 ---
 title: "What I learned from The Triple Package"
 date: 2025-10-14
-date-modified: 2026-12-05
 description: "Ambition, discipline and the cost of constantly needing to prove oneself."
 page-layout: article
 toc: true
