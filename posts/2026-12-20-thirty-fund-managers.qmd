@@ -1,0 +1,24 @@
+---
+title: "What if 30 funds use the same AI forecast?"
+date: 2026-12-20
+description: "How a shared AI forecast can improve each fund manager’s accuracy and leave a portfolio more exposed to a common mistake."
+page-layout: article
+toc: false
+image: false
+---
+
+While reading the [ECB’s November 2026 Financial Stability Review](https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html), I paused at Chart A.4(c). It showed that AI-driven equity funds were more likely than comparable funds to experience large losses at the same time.
+
+The chart took me back to my PhD days in control theory. It reminded me of a problem known as leader-following consensus, where we study how a group of agents can converge towards a common reference.
+
+Looking at this from a financial risk perspective, I found myself wondering … **What happens if the reference itself is wrong?**
+
+I decided to try a small experiment. I simulated 30 fund managers, each forming their own view on whether a bond yield would rise or fall. I gradually increased the weight each manager gave to the same AI forecast.
+
+When that weight reached two-thirds, each manager’s root mean squared forecast error was 36.8% lower than it had been without AI. For the average of the 30 forecasts, the same measure rose by 52.8%. In one deliberately adverse scenario, the number of managers on the wrong side of the trade went from 4 to 26.
+
+What interested me was how easily I could have missed this. Had I reviewed each manager’s results separately, I would have seen an improvement in all 30 cases. Only when I put their forecasts together could I see how much of the same error they now shared.
+
+I explore the model and the financial consequences in my note on Quant with Vahab, [Individually smarter, collectively more vulnerable?](https://www.quantwithvahab.com/writing/individually-smarter-collectively-vulnerable)
+
+If I spread my money across 30 funds, how many independent views am I actually investing in?
