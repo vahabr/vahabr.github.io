@@ -4,8 +4,20 @@ date: 2026-12-21
 description: "A short note on my new book and why I often find the follow-up question the most interesting part of a quant interview."
 page-layout: article
 toc: false
-image: false
+image: ../img/quantitative-interview-questions.png
+image-alt: "Front cover of Quantitative Interview Questions by Vahab Rostampour"
 ---
+
+::: {.book-reading-intro style="display: flow-root;"}
+
+```{=html}
+<div class="reading-cover-frame" style="float:right;display:block;width:140px!important;height:210px!important;min-width:140px!important;max-width:140px!important;min-height:210px!important;max-height:210px!important;margin:0 0 1rem 1.25rem;padding:0;box-sizing:content-box;">
+  <svg xmlns="http://www.w3.org/2000/svg" width="140" height="210" viewBox="0 0 140 210" role="img" aria-label="Front cover of Quantitative Interview Questions by Vahab Rostampour" style="display:block;width:140px!important;height:210px!important;max-width:none!important;max-height:none!important;overflow:hidden;">
+    <title>Front cover of Quantitative Interview Questions by Vahab Rostampour</title>
+    <image href="../img/quantitative-interview-questions.png" x="0" y="0" width="140" height="210" preserveAspectRatio="xMidYMid meet"/>
+  </svg>
+</div>
+```
 
 I’m happy to share that my book, *Quantitative Interview Questions*, is now available in paperback on [Amazon](https://www.amazon.com/dp/B0HX4FNXVN?spcref=PRINT_LISTING).
 
@@ -18,3 +30,5 @@ Suppose you’ve just shown on the whiteboard that the variance of the sum of tw
 For this calculation, zero covariance is enough. Explaining why can tell the interviewer quite a bit about how you think.
 
 That’s the kind of conversation I had in mind when I wrote this book.
+
+:::
