@@ -1,0 +1,20 @@
+---
+title: "Quantitative Interview Questions is now on Amazon"
+date: 2026-12-21
+description: "A short note on my new book and why I often find the follow-up question the most interesting part of a quant interview."
+page-layout: article
+toc: false
+image: false
+---
+
+I’m happy to share that my book, *Quantitative Interview Questions*, is now available in paperback on [Amazon](https://www.amazon.com/dp/B0HX4FNXVN?spcref=PRINT_LISTING).
+
+For me, a quant interview often gets interesting just after you’ve given the right answer.
+
+Suppose you’ve just shown on the whiteboard that the variance of the sum of two independent random variables is the sum of their variances. Then someone asks …
+
+*“Did you actually need independence?”*
+
+For this calculation, zero covariance is enough. Explaining why can tell the interviewer quite a bit about how you think.
+
+That’s the kind of conversation I had in mind when I wrote this book.

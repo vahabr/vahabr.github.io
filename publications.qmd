@@ -9,9 +9,7 @@ toc-depth: 3
 
 This page presents a selection of my research outputs, spanning journal articles, conference papers, books, and theses. The works are grouped by category and year, with the most recent contributions listed first. My publications reflect ongoing interests in stochastic modelling, optimisation, control of complex systems, and quantitative risk management, with applications across energy, infrastructure, and finance.
 
-## In Preprations
-
-- **V. Rostampour.** *Book Project: Quantitative Interview Questions (QIQ V1.0)*
+## In preparation {#in-preprations}
 
 - **V. Rostampour.** *Stabilising Lifetime PD Models under Forecast Uncertainty.* In Preparation to submit for Journal of Credit Risk
 [![Code](https://img.shields.io/badge/GitHub-repo-black)](https://github.com/vahabr/research-lab/tree/main/lifetime-PD-AKF)
@@ -93,6 +91,9 @@ This page presents a selection of my research outputs, spanning journal articles
 
 
 ## Books & Chapters
+
+#### 2026
+- **Rostampour, Vahab.** *Quantitative Interview Questions.* Independently published, 2026. [Paperback on Amazon](https://www.amazon.com/dp/B0HX4FNXVN?spcref=PRINT_LISTING)
 
 #### 2019
 - **Rostampour, Vahab**, Ter Haar, Ole, Keviczky, Tamas. *Computationally tractable reserve scheduling for AC power systems with wind power generation.* In Palensky et al. (eds), Springer, Cham, 2019. [DOI: 10.1007/978-3-030-00057-8_10](https://doi.org/10.1007/978-3-030-00057-8_10)

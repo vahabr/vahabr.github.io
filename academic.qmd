@@ -117,7 +117,6 @@ My publications cover stochastic optimisation, control of networked systems, ene
 
 - **V. Rostampour.** *Stabilising Lifetime PD Models under Forecast Uncertainty.* Preprint, 2025. [arXiv:2509.10586](https://arxiv.org/abs/2509.10586) · [Code](https://github.com/vahabr/research-lab/tree/main/lifetime-PD-AKF)
 - **V. Rostampour**, A. Takeda, T. Kanamori. *Vanishing Duality Gap in Uncertain Nonconvex Problems.* Working manuscript.
-- **V. Rostampour.** *Quantitative Interview Questions (QIQ V1.0).* Book project; not a published book.
 
 ### Journal Articles
 
@@ -189,6 +188,9 @@ My publications cover stochastic optimisation, control of networked systems, ene
 - K. Margellos, **V. Rostampour**, M. Vrakopoulou, M. Prandini, G. Andersson, J. Lygeros. *Stochastic Unit Commitment and Reserve Scheduling: A Tractable Formulation with Probabilistic Certificates.* ECC, 2513–2518, Zürich, 2013. [DOI: 10.23919/ECC.2013.6669532](https://doi.org/10.23919/ECC.2013.6669532)
 
 ### Books & Chapters
+
+#### 2026
+- **Rostampour, Vahab.** *Quantitative Interview Questions.* Independently published, 2026. [Paperback on Amazon](https://www.amazon.com/dp/B0HX4FNXVN?spcref=PRINT_LISTING)
 
 #### 2019
 - **Rostampour, Vahab**, Ter Haar, Ole, Keviczky, Tamas. *Computationally tractable reserve scheduling for AC power systems with wind power generation.* In Palensky et al. (eds), Springer, Cham, 2019. [DOI: 10.1007/978-3-030-00057-8_10](https://doi.org/10.1007/978-3-030-00057-8_10)
